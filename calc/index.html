@@ -157,6 +157,17 @@ function need(v,keys){return keys.every(k=>v[k]!==null&&v[k]!==''&&!Number.isNaN
 function V(k,val,cls){return {k,v:val,cls}}
 
 /* ===================== calculadoras ===================== */
+/* Metroticket 2.0 (Mazzaferro, Gastroenterology 2018): Fine-Gray para muerte por HCC.
+   Coeficientes = promedio de las 10 muestras de validación cruzada (tabla 3); el rango usa las 10 muestras. */
+const MT2={bA:[0.8392,0.7278,0.8679,0.8595,0.8842,0.8124,0.7721,0.7999,0.8141,0.7912],bN:[0.2288,0.2654,0.1933,0.2420,0.2267,0.2156,0.2434,0.2195,0.2006,0.2327],
+ h1:[0.0028,0.0029,0.0027,0.0026,0.0025,0.0027,0.0028,0.0027,0.0022,0.0028],h3:[0.0110,0.0102,0.0115,0.0094,0.0105,0.0123,0.0110,0.0119,0.0111,0.0118],h5:[0.0141,0.0132,0.0143,0.0121,0.0133,0.0156,0.0137,0.0146,0.0145,0.0143]};
+function metroticket(N,mx,afp){ /* N: nódulos viables ≥ 1 cm · mx: diámetro del mayor (cm) · afp ng/mL. Devuelve sobrevida específica por HCC (%) */
+  const prom=a=>a.reduce((x,y)=>x+y,0)/a.length, la=Math.log10(Math.max(afp,1)), sn=N+mx;
+  const sv=(bA,bN,h)=>100*Math.exp(-h*Math.exp(bA*la+bN*sn));
+  const bA=prom(MT2.bA), bN=prom(MT2.bN);
+  const f5=MT2.bA.map((x,i)=>sv(x,MT2.bN[i],MT2.h5[i]));
+  return {s1:sv(bA,bN,prom(MT2.h1)),s3:sv(bA,bN,prom(MT2.h3)),s5:sv(bA,bN,prom(MT2.h5)),min:Math.min(...f5),max:Math.max(...f5),sn:sn};
+}
 const CALCS=[
 /* ---------- cirrosis ---------- */
 {id:'child',g:'Cirrosis',t:'Child-Pugh',d:'Clasificación de función hepática en cirrosis.',
@@ -602,12 +613,21 @@ const CALCS=[
   const ucsf=!inv&&((N===1&&mx<=6.5)||(N<=3&&mx<=4.5&&sum<=8));
   const u7=!inv&&(mx+N<=7);
   let mt=null; if(v.afp!==null&&!Number.isNaN(v.afp)){const lim=v.afp<200?7:v.afp<=400?5:v.afp<=1000?4:0; mt=!inv&&lim>0&&(mx+N<=lim);}
+  const m2=(v.afp!==null&&!Number.isNaN(v.afp))?metroticket(N,mx,v.afp):null;
   let fr=null; if(v.afp!==null&&!Number.isNaN(v.afp)){fr=(mx<=3?0:mx<=6?1:4)+(N<=3?0:2)+(v.afp<=100?0:v.afp<=1000?2:3);}
   const row=(a,b)=>`<tr><td>${a}</td><td class="${b?'si':'no'}">${b?'Dentro':'Fuera'}</td></tr>`;
   return {vals:[V('BCLC',bclc,bclc==='0'||bclc==='A'?'ok':bclc==='B'?'mid':'bad'),V('Nódulos',N,''),V('Mayor + n.º',fmt(mx+N,1),'')],
-   txt:`<b>Primera opción BCLC 2026:</b> ${trat}<table><tr><th>Criterio de trasplante</th><th></th></tr>${row('Milán',mil)}${row('UCSF',ucsf)}${row('Up-to-seven',u7)}${mt===null?'':row('Metroticket 2.0 (AFP &lt; 200: ≤ 7 · 200–400: ≤ 5 · 400–1.000: ≤ 4)',mt)}${fr===null?'':`<tr><td>Modelo AFP francés (≤ 2 = bajo riesgo)</td><td class="${fr<=2?'si':'no'}">${fr} pts</td></tr>`}</table>${v.afp>1000?'<b>AFP &gt; 1.000 ng/mL excluye el trasplante</b> salvo descenso sostenido con tratamiento locorregional.':''}${mt===null?'':`<br><b>Norma chilena 2026</b> (enlistar: HCC ≥ 2 cm, sobrevida específica a 5 años &gt; 70 % con Metroticket 2.0, AFP &lt; 500, sin invasión macrovascular ni extrahepática): ${inv?'<b>no enlistable</b> por invasión o extensión.':v.afp>=500?'<b>AFP ≥ 500</b>: no enlistable ni candidato a downstaging por norma hasta que baje.':mx<2?'nódulo mayor &lt; 2 cm: sin excepción aún.':mt?'dentro del criterio simplificado (equivale a ≥ ~70 %): <b>enlistable</b>.':'fuera del criterio simplificado: calcular el porcentaje exacto en <a href="http://www.hcc-olt-metroticket.org/" target="_blank" rel="noopener">hcc-olt-metroticket.org</a>; 50–69 % = <b>downstaging</b>, &lt; 50 % = no candidato.'}`}`}},
+   txt:`<b>Primera opción BCLC 2026:</b> ${trat}<table><tr><th>Criterio de trasplante</th><th></th></tr>${row('Milán',mil)}${row('UCSF',ucsf)}${row('Up-to-seven',u7)}${mt===null?'':row('Metroticket 2.0 (AFP &lt; 200: ≤ 7 · 200–400: ≤ 5 · 400–1.000: ≤ 4)',mt)}${fr===null?'':`<tr><td>Modelo AFP francés (≤ 2 = bajo riesgo)</td><td class="${fr<=2?'si':'no'}">${fr} pts</td></tr>`}</table>${v.afp>1000?'<b>AFP &gt; 1.000 ng/mL excluye el trasplante</b> salvo descenso sostenido con tratamiento locorregional.':''}${mt===null?'':`<br><b>Norma chilena 2026</b> (enlistar: HCC ≥ 2 cm, sobrevida específica a 5 años &gt; 70 % con Metroticket 2.0, AFP &lt; 500, sin invasión macrovascular ni extrahepática): ${inv?'<b>no enlistable</b> por invasión o extensión.':v.afp>=500?'<b>AFP ≥ 500</b>: no enlistable ni candidato a downstaging por norma hasta que baje.':mx<2?'nódulo mayor &lt; 2 cm: sin excepción aún.':`Metroticket 2.0 exacto: <b>${fmt(m2.s5,1)} %</b> de sobrevida específica a 5 años → ${m2.s5>70?'<b>enlistable</b>':m2.s5>=50?'<b>downstaging</b> (50–70 %)':'<b>no candidato</b> (&lt; 50 %)'}. Detalle en la calculadora <a href="#metro">Metroticket 2.0</a>.`}`}`}},
  ref:'Reig M et al. BCLC 2026 (J Hepatol) · Mazzaferro V, NEJM 1996 · Yao FY, Hepatology 2001 · Mazzaferro V, Gastroenterology 2018 (Metroticket 2.0) · Duvoux C, Gastroenterology 2012 · Norma de trasplante hepático ISP–MINSAL 2026.'},
 
+{id:'metro',g:'Hepatocarcinoma',t:'Metroticket 2.0: sobrevida tras trasplante por HCC',d:'Sobrevida específica por HCC a 1, 3 y 5 años y sobrevida global a 5 años después del trasplante, según el mayor nódulo viable, el número de nódulos y la AFP. Es el modelo que usa la norma chilena 2026 para enlistar.',
+ i:[n('mx','Diámetro del nódulo viable mayor','cm','3.3'),n('nn','Número de nódulos viables (≥ 1 cm)','','1'),n('afp','AFP (última antes del trasplante)','ng/mL','15'),c('hcv','Cirrosis por virus C'),c('vas','Invasión macrovascular o extrahepática')],
+ f(v){ if([v.mx,v.nn,v.afp].some(x=>x===null||Number.isNaN(x)))return null;
+  const r=metroticket(v.nn,v.nn===0?0:v.mx,v.afp), glob=r.s5-(v.hcv?18.1:8.6);
+  const cat=v.vas?['No enlistable: invasión macrovascular o extrahepática','bad']:v.afp>=500?['AFP ≥ 500: no enlistable ni candidato a downstaging hasta que baje','bad']:r.s5>70?['> 70 %: enlistable (norma chilena 2026)','ok']:r.s5>=50?['50–70 %: downstaging antes de enlistar','mid']:['< 50 %: no candidato a trasplante','bad'];
+  return {vals:[V('Sobrevida HCC 5 años',fmt(r.s5,1)+' %',cat[1]),V('Global 5 años',fmt(Math.max(glob,0),1)+' %',''),V('N.º + diámetro',fmt(r.sn,1),'')],
+   txt:`<b>${cat[0]}.</b><table><tr><th>Sobrevida específica por HCC</th><th></th></tr><tr><td>1 año</td><td>${fmt(r.s1,1)} %</td></tr><tr><td>3 años</td><td>${fmt(r.s3,1)} %</td></tr><tr><td>5 años</td><td>${fmt(r.s5,1)} % <span style="color:var(--fg2,#667)">(${fmt(r.min,1)}–${fmt(r.max,1)} % entre las 10 muestras del modelo)</span></td></tr><tr><td>Global a 5 años (${v.hcv?'VHC: −18,1':'sin VHC: −8,6'} puntos)</td><td>${fmt(Math.max(glob,0),1)} %</td></tr></table>Fórmula (Fine-Gray): sobrevida HCC = 100 × exp[−H₀ × exp(0,817 × log₁₀ AFP + 0,227 × (n.º + diámetro))], con H₀ a 5 años 0,014 (1 año 0,003; 3 años 0,011). La global resta la mortalidad por otras causas que informa el artículo.`}},
+ ref:'Mazzaferro V, Sposito C, Zhou J, et al. Metroticket 2.0 model for analysis of competing risks of death after liver transplantation for hepatocellular carcinoma. Gastroenterology. 2018;154:128-139 · Norma de trasplante hepático ISP–MINSAL 2026.'},
 {id:'pageb',g:'Hepatocarcinoma',t:'PAGE-B (VHB)',d:'Riesgo de HCC a 5 años en VHB tratado con análogos.',
  i:[n('age','Edad','años','52'),s('sex','Sexo',[['m','Hombre'],['f','Mujer']]),n('plt','Plaquetas','×10³/µL','180')],
  f(v){if(!need(v,['age','plt']))return null; const a=v.age<30?0:v.age<40?2:v.age<50?4:v.age<60?6:v.age<70?8:10;
@@ -837,6 +857,12 @@ hcc:{uso:'r',
  esc:(v,r)=>{const st=r.vals[0].v;return {h:['BCLC','Definición','Primera opción'],rows:[['0','Único ≤ 2 cm, ECOG 0','Ablación o resección'],['A','Único o ≤ 3 nódulos ≤ 3 cm, ECOG 0','Resección, ablación o trasplante'],['B','Multinodular, ECOG 0','Trasplante extendido, TACE/TARE o sistémica'],['C','Invasión portal o extrahepática, o ECOG 1–2','Inmunoterapia combinada'],['D','ECOG &gt; 2 o hepatopatía terminal','Soporte']],on:['0','A','B','C','D'].indexOf(st)}},
  ej:[{l:'BCLC 0',v:{nod:'1.8',afp:12,ecog:'0',fun:'p'}},{l:'BCLC A (Milán)',v:{nod:'2.5, 2, 1.5',afp:40,ecog:'0',fun:'p'}},{l:'BCLC B',v:{nod:'4, 3, 2.5, 2',afp:150,ecog:'0',fun:'p'}},{l:'Fuera de Milán, AFP 320',v:{nod:'3.5, 2.5, 2',afp:320,ecog:'0',fun:'p'}},{l:'BCLC C',v:{nod:'5.5',afp:850,vas:true,ecog:'1',fun:'p'}},{l:'BCLC D',v:{nod:'3',afp:20,ecog:'3',fun:'p'}}]},
 
+metro:{uso:'r',
+ que:'Probabilidad de no morir por HCC (y sobrevida global) a 5 años después del trasplante, con el mayor nódulo viable, el número de nódulos y la AFP.',
+ cuando:'Al presentar un HCC a comité de trasplante y después de cada terapia puente o de downstaging: la norma chilena 2026 enlista con &gt; 70 % y deriva a downstaging entre 50 y 70 %.',
+ ojo:'Se ingresan los nódulos <b>viables</b> (realce arterial con lavado) de la última imagen antes de decidir; la respuesta completa cuenta como 0 nódulos y 0 cm. El diámetro incluye la necrosis del nódulo. Usa la última AFP. La sobrevida global resta 8,6 puntos (18,1 con VHC) por muertes de otra causa; MDCalc y hcc-olt-metroticket.org muestran ambas: la norma usa la <b>específica por HCC</b>. Ojo: en los puntos de corte publicados (AFP &lt; 200 y suma ≤ 7) el modelo da ~64–70 %, no exactamente 70 %: los cortes salen de un gráfico de contorno redondeado.',
+ esc:(v,r)=>{const p=parseFloat(String(r.vals[0].v).replace(',','.'));return {h:['Sobrevida específica a 5 años','Conducta (norma chilena 2026)'],rows:[['&gt; 70 %','Enlistar (con AFP &lt; 500 y sin invasión macrovascular ni extrahepática)'],['50–70 %','Downstaging y recalcular'],['&lt; 50 %','No candidato']],on:p>70?0:p>=50?1:2}},
+ ej:[{l:'Único 3,3 cm, AFP 15',v:{mx:3.3,nn:1,afp:15}},{l:'Tres nódulos, mayor 3,5 cm, AFP 320',v:{mx:3.5,nn:3,afp:320}},{l:'Respuesta completa tras TACE',v:{mx:0,nn:0,afp:8}},{l:'Fuera: 5 cm × 3, AFP 450, VHC',v:{mx:5,nn:3,afp:450,hcv:true}}]},
 pageb:{uso:'s',
  que:'Riesgo de HCC a 5 años en hepatitis B tratada con análogos (edad, sexo, plaquetas).',
  cuando:'VHB sin cirrosis en tratamiento: decide si hacer vigilancia de HCC.',
