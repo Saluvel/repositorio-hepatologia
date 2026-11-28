@@ -6,7 +6,7 @@
 <meta name="author" content="Dr. Moisés Oropeza">
 <meta name="description" content="Calculadoras de hepatología: Child-Pugh, MELD, MELD-Na, MELD 3.0, CLIF-C, Lille, Maddrey, HAI, FIB-4, BCLC, Milán, Metroticket y más.">
 <meta name="theme-color" content="#173a5e">
-<title>Calculadoras Hepatología</title>
+<title>Calculadoras · Repositorio de Moisés · Hepatología</title>
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
 <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
@@ -354,7 +354,7 @@ const CALCS=[
     s('tipo','Tipo de cirugía',[['pa','Pared abdominal (hernias)'],['lap','Abdominal laparoscópica'],['ab','Abdominal abierta'],['vas','Vascular'],['ort','Ortopédica mayor'],['car','Torácica o cardíaca']]),
     c('urg','Cirugía de urgencia'),c('asc','Ascitis no controlada'),c('hp','HPCS o GPVH ≥ 16 mmHg')],
  f(v){if(!need(v,['meld']))return null;
-  const m=v.meld, cpM={A:'~10 %',B:'~31 %',C:'~76 %'}[v.cp], mM=m<8?'~6 %':m<12?'~6–25 %':m<=15?'~25 %':m<=20?'~25–50 %':'~50 %';
+  const m=v.meld, cpM={A:'~10 %',B:'~31 %',C:'~76 %'}[v.cp], mM=m<8?'~6 %':m<12?'~10 %':m<=15?'~25 %':m<=20?'~44 %':'≥ 50 %';
   let nivel=0; if(v.cp==='B'||(m>=10&&m<=15))nivel=1; if(v.cp==='C'||m>15)nivel=2; if(v.urg||['ab','car'].includes(v.tipo))nivel=Math.min(2,nivel+1); if(v.asc||v.hp)nivel=Math.max(nivel,1);
   const etq=['Bajo','Intermedio','Alto'][nivel];
   const cond=['Operar con manejo perioperatorio estándar en centro con hepatología.','Optimizar antes: control de ascitis, nutrición, corrección de sodio y función renal; decidir en equipo con hepatología. Considerar alternativas menos invasivas.','Evitar la cirugía electiva; evaluar trasplante primero o en conjunto. Si es urgente, centro con trasplante y UPC.'][nivel];
@@ -454,7 +454,7 @@ const CALCS=[
     s('hcu','Cobre hepático',[[0,'No medido'],[-1,'Normal (< 50 µg/g)'],[1,'50–249 µg/g, o rodanina + sin cuantificación'],[2,'≥ 250 µg/g (> 5 × LSN)']]),
     s('mut','Mutaciones ATP7B',[[0,'Ninguna detectada'],[1,'Una'],[4,'Dos']])],
  f(v){const p=+v.kf+ +v.neu+ +v.hem+ +v.cer+ +v.cu+ +v.hcu+ +v.mut;
-  return {vals:[V('Leipzig',p,p>=4?'bad':p>=2?'mid':'ok')],txt:p>=4?'<b>≥ 4: diagnóstico establecido</b>.':p>=2?'2–3: probable; completar estudio (cobre hepático, genética).':'0–1: improbable.'}},
+  return {vals:[V('Leipzig',p,p>=4?'bad':p===3?'mid':'ok')],txt:p>=4?'<b>≥ 4: diagnóstico establecido</b>.':p===3?'3: posible; completar estudio (cobre hepático, genética).':'≤ 2: muy improbable.'}},
  ref:'Ferenci P et al. Liver Int 2003 · EASL-ERN Wilson 2025.'},
 
 /* ---------- agudo ---------- */
@@ -799,8 +799,8 @@ leipzig:{uso:'s',
  que:'Puntaje diagnóstico de enfermedad de Wilson (clínica, ceruloplasmina, cobre urinario y hepático, genética).',
  cuando:'Sospecha de Wilson: hepatopatía en &lt; 40 años, FHA con hemólisis, síntomas neuropsiquiátricos.',
  ojo:'La ceruloplasmina puede ser normal con inflamación; el cobre urinario se eleva en otras colestasias.',
- esc:(v,r)=>{const p=+r.vals[0].v;return {h:['Puntaje','Lectura'],rows:[['0–1','Improbable'],['2–3','Probable: completar estudio'],['≥ 4','Diagnóstico establecido']],on:p<=1?0:p<=3?1:2}},
- ej:[{l:'Establecido',v:{kf:'2',neu:'1',hem:'0',cer:'2',cu:'2',hcu:'0',mut:'0'}},{l:'Probable',v:{kf:'0',neu:'0',hem:'0',cer:'1',cu:'1',hcu:'0',mut:'1'}},{l:'Improbable',v:{kf:'0',neu:'0',hem:'0',cer:'1',cu:'0',hcu:'0',mut:'0'}}]},
+ esc:(v,r)=>{const p=+r.vals[0].v;return {h:['Puntaje','Lectura'],rows:[['≤ 2','Muy improbable'],['3','Posible: completar estudio'],['≥ 4','Diagnóstico establecido']],on:p<=2?0:p===3?1:2}},
+ ej:[{l:'Establecido',v:{kf:'2',neu:'1',hem:'0',cer:'2',cu:'2',hcu:'0',mut:'0'}},{l:'Posible',v:{kf:'0',neu:'0',hem:'0',cer:'1',cu:'1',hcu:'0',mut:'1'}},{l:'Improbable',v:{kf:'0',neu:'0',hem:'0',cer:'1',cu:'0',hcu:'0',mut:'0'}}]},
 
 rfactor:{uso:'r',
  que:'Patrón de daño (factor R) y ley de Hy.',

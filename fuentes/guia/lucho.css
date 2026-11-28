@@ -1,0 +1,22 @@
+/* ===== Versión de estudio de Lucho: recuadros «Para empezar», lectura de tablas, glosario y menú móvil ===== */
+main,#wrap>main,.inner{min-width:0}
+.hero h1,main h1,main h2{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+#navtoggle{display:none}
+@media (max-width:900px){
+ #navtoggle{display:flex;justify-content:space-between;align-items:center;width:calc(100% - 28px);margin:0 14px 10px;padding:9px 12px;font:600 14px/1.2 inherit;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:8px;cursor:pointer}
+ #navtoggle:focus-visible{outline:2px solid #9fdcd6;outline-offset:2px}
+ #nav:not(.abierto) #navlinks{display:none}
+ #nav{position:sticky!important;top:0;z-index:20;max-height:100vh;overflow-y:auto}
+}
+.pe{background:#eef3f9;border:1px solid #cdd9e8;border-left:4px solid var(--marino2);border-radius:8px;padding:14px 18px;margin:18px 0 26px;font-size:15px}
+.pe .pe-t{font-weight:700;color:var(--marino2);text-transform:uppercase;letter-spacing:.6px;font-size:12px;margin-bottom:6px}
+.pe p{margin:6px 0}.pe ol{margin:4px 0 2px 20px;padding:0}.pe li{margin:3px 0}.pe .pe-s{margin-top:10px}
+p.leer{font-size:13.5px;color:#4a5560;background:#f7f7f2;border-radius:6px;padding:7px 11px;margin:14px 0 6px}
+p.leer b{color:var(--marino2)}
+.gl{border-bottom:1.5px dotted var(--marino2);cursor:help}
+abbr.gl{text-decoration:none}
+#gl-pop{position:absolute;z-index:9999;max-width:300px;background:#12304f;color:#fff;font-size:13.5px;line-height:1.45;padding:9px 12px;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.25);display:none}
+#gl-pop b{color:#a8cdf0}
+#glos-lista dt{font-weight:700;color:var(--marino);margin-top:10px}#glos-lista dd{margin:2px 0 0 0}
+.credito-lucho{margin-top:10px;font-size:13px;opacity:.9}
+@media print{.pe{break-inside:avoid}}

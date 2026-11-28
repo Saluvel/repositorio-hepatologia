@@ -18,6 +18,7 @@ Fisiopatología: La sangre entra por la zona 1 y sale por la zona 3; la bilis fl
 @ Placa limitante y hepatitis de interfase :: Interfase no es sinónimo de HAI
 Definición: **Placa limitante**: primera hilera de hepatocitos en contacto con el estroma portal. **Hepatitis de interfase**: el infiltrado la cruza y destruye hepatocitos periportales; es el nombre actual de la «necrosis en sacabocados» (piecemeal necrosis).
 Patología: La interfase mide **actividad**, no etiología: aparece en HAI, VHB y VHC crónicas, DILI (nitrofurantoína, minociclina, anti-TNF, inhibidores de checkpoint), Wilson y CBP con rasgos de HAI.
+Fisiopatología: Los linfocitos T CD4 y CD8 y los plasmocitos del espacio porta reconocen antígenos presentados por los hepatocitos periportales (autoantígenos como CYP2D6 o SepSecS en la HAI; péptidos virales en VHB y VHC) y los destruyen por **apoptosis** (perforina y granzima, Fas–FasL). La muerte repetida en la interfase activa las **células estrelladas** periportales por TGF-β y PDGF: por eso la interfase persistente es el motor de la **fibrosis periportal** y de los septos porta–porta, cualquiera sea la causa.
 - **Consenso IAIHPG 2022**: rosetas y emperipolesis **ya no se consideran específicas** de HAI (en los criterios simplificados 2008 definían la histología «típica»).
 - **HAI aguda**: puede ser predominantemente lobulillar con **necrosis centrolobulillar** y poca interfase; es compatible si hay al menos un rasgo portal. Una necrosis de zona 3 no descarta HAI.
 - Lo que inclina a HAI es el conjunto: plasmocitos abundantes, interfase más que leve, IgG alta, autoanticuerpos y exclusión de otras causas.
@@ -33,6 +34,7 @@ Patología: **Zona 3**: isquemia, paracetamol, congestión (insuficiencia cardí
 @ Cómo se gradúa: Ishak modificado :: Grado, estadio y equivalencias de fibrosis
 Definición: **Grado** = actividad necroinflamatoria (mHAI de Ishak 0–18; METAVIR A0–A3): cambia rápido y responde al tratamiento. **Estadio** = fibrosis (Ishak 0–6; METAVIR, Kleiner o NASH CRN F0–F4): define pronóstico.
 Patología: Equivalencia aproximada METAVIR → Ishak: **F1 = 1–2 · F2 = 3 · F3 = 4 · F4 = 5–6** (Ishak 5 = cirrosis incompleta). En MASH (NASH CRN) el F1 se subdivide: **1a–1b** perisinusoidal zona 3 leve o moderada, **1c** solo portal; F2 suma zona 3 y portal.
+Fisiopatología: El **grado** es dinámico porque depende de la carga antigénica y de la respuesta inmune: baja en semanas con antivirales o inmunosupresión. El **estadio** es la cicatriz acumulada: la necrosis repetida transforma las células estrelladas en **miofibroblastos** que depositan colágeno I y III; los septos con **puentes porta–central** derivan sangre fuera del sinusoide y aumentan la resistencia intrahepática, de ahí la relación del estadio (y de Laennec) con el GPVH. La fibrosis puede regresar al eliminar la causa, pero más lento e incompleto cuando los septos son anchos y el colágeno está entrecruzado.
 - Umbrales que cambian conducta: fibrosis **significativa ≥ F2**, **avanzada ≥ F3**, cirrosis F4.
 - **Laennec** subdivide la cirrosis por grosor de septos: **4A** finos, **4B** ≥ 2 septos anchos, **4C** ≥ 1 septo muy ancho o muchos micronódulos; se correlaciona con el GPVH.
 - En HAI, la **remisión histológica** es mHAI < 4/18; la interfase persistente con transaminasas normales predice recaída al suspender.
@@ -55,6 +57,7 @@ Laboratorio: **Prueba de Koller**: si el INR se corrige con vitamina K parentera
 Definición: Daño hepatocelular de menos de 6 meses de evolución, con transaminasas habitualmente > 10 × LSN.
 Patología: Desorganización lobulillar, hepatocitos balonizados, cuerpos apoptóticos (acidófilos o de Councilman) e infiltrado portal y lobulillar mononuclear. La hepatitis isquémica muestra **necrosis coagulativa centrolobulillar (zona 3)** con poca inflamación.
 Clínica: Pródromo seudogripal, coluria e ictericia; dolor en el hipocondrio derecho y hepatomegalia sensible. Fiebre alta, leucopenia y transaminasas altísimas sin ictericia: pensar en herpes simple (sobre todo en embarazo e inmunosupresión).
+Fisiopatología: VHA, VHB y VHE son poco citopáticos: el daño lo producen los **linfocitos T CD8 citotóxicos** que reconocen hepatocitos infectados (perforina y granzima, Fas–FasL, IFN-γ), por eso el pico de ALT y la ictericia coinciden con la respuesta inmune y no con la viremia máxima. El herpes simple y el adenovirus sí son citopáticos (necrosis extensa con poca inflamación). En la isquemia y el paracetamol la necrosis es directa y de **zona 3**: pico más alto, LDH muy alta y caída rápida.
 - **Hepatitis isquémica**: insuficiencia cardíaca, shock o hipoxemia; AST > ALT al inicio, LDH muy alta y caída ≥ 50 % de las transaminasas en 72 h; la bilirrubina sube después.
 - **VHA**: el adulto hace ictericia (~70 %) más que el niño; formas colestásica prolongada, recidivante y gatillante de HAI.
 - **IgM anti-HBc** es el marcador de hepatitis B aguda (positiva en el período de ventana, cuando el HBsAg ya se negativizó).
@@ -65,6 +68,7 @@ Definición: INR ≥ 1,5 con encefalopatía, sin cirrosis previa y con menos de 
 Clínica: Clasificación de O'Grady por el intervalo ictericia–encefalopatía: **hiperaguda ≤ 7 días** (paracetamol, isquemia; más edema cerebral pero mejor sobrevida espontánea), **aguda 8–28 días** y **subaguda 4–12 semanas** (DILI idiosincrática, indeterminada; menos edema y peor pronóstico sin trasplante). El hígado que se achica en imágenes es mal signo.
 Patología: Necrosis masiva o submasiva. La biopsia rara vez cambia la conducta; si se hace, transyugular.
 Laboratorio: Amonio arterial > 150–200 µmol/L se asocia a hipertensión intracraneana y herniación.
+Fisiopatología: La necrosis masiva libera **DAMPs** que gatillan una respuesta inflamatoria sistémica con vasodilatación y luego **inmunoparálisis** (infecciones en ~80 %). La falla de la ureagénesis lleva **amonio** al astrocito, que lo convierte en **glutamina**: edema citotóxico e hipertensión intracraneana, más frecuentes en la forma hiperaguda. La caída simultánea de procoagulantes y anticoagulantes deja una hemostasia **rebalanceada**: el INR mide síntesis y pronóstico, no riesgo de sangrado.
 - **Clave de Wilson fulminante**: FA/bilirrubina < 4, AST/ALT > 2,2, hemólisis Coombs negativa, < 40 años.
 - **N-acetilcisteína también en FHA no paracetamol**, con encefalopatía I–II (Lee 2009): mejora la sobrevida sin trasplante.
 - Embarazo: hígado graso agudo, HELLP, VHE (genotipo 1) y herpes; el parto es parte del tratamiento en las dos primeras.
@@ -77,11 +81,13 @@ Examen físico: Hígado duro, de borde cortante y nodular, a menudo pequeño con
 Patología: **Micronodular** (< 3 mm): alcohol, hemocromatosis, obstrucción biliar. **Macronodular** (> 3 mm): virus, Wilson, A1AT. La biopsia ya no es necesaria para el diagnóstico si los tests no invasivos y la imagen son concluyentes.
 Imagen: Contorno nodular (el signo ecográfico más específico), hipertrofia del caudado (drena directo a la vena cava inferior; también en Budd-Chiari), atrofia del lóbulo derecho, signos de hipertensión portal.
 Laboratorio: Trombocitopenia (< 150.000: el marcador más precoz, por hiperesplenismo y trombopoyetina baja), AST/ALT > 1, hipergammaglobulinemia policlonal (IgA en alcohol, IgG en HAI, IgM en CBP).
+Fisiopatología: Los estigmas cutáneos y endocrinos son **hiperestrogenismo relativo**: el hígado depura menos estrógenos, la derivación portosistémica aumenta la aromatización periférica de androstenediona a estrona y la SHBG elevada reduce la testosterona libre (arañas vasculares, eritema palmar, ginecomastia, atrofia testicular). La **trombocitopenia** combina secuestro esplénico y menor síntesis hepática de trombopoyetina. La **hipergammaglobulinemia** se debe a antígenos intestinales que escapan al filtro de las células de Kupffer por los shunts. El fetor hepaticus es el **dimetilsulfuro** derivado de la metionina que el hígado no metaboliza.
 - **Cabeza de medusa frente a obstrucción de cava**: en hipertensión portal el flujo se aleja del ombligo; en la obstrucción de la vena cava inferior las venas infraumbilicales fluyen hacia arriba.
 - **Soplo de Cruveilhier-Baumgarten**: zumbido venoso periumbilical por recanalización de la vena umbilical.
 - Las telangiectasias y el eritema palmar también aparecen en el embarazo normal, la tirotoxicosis y la artritis reumatoide.
 
 @ Función hepática y pronóstico: Child-Pugh y MELD :: Origen de los puntajes
+Fisiopatología: Cada variable mide un mecanismo distinto: la **bilirrubina**, la excreción; el **INR**, la síntesis de factores de vida media corta; la **albúmina**, la síntesis lenta (y el estado nutricional e inflamatorio); la **creatinina**, la hipoperfusión renal por la circulación hiperdinámica; y el **sodio**, el exceso de vasopresina por hipovolemia arterial efectiva. Por eso el MELD-Na y el MELD 3.0 predicen mejor la mortalidad del descompensado.
 - **Child-Turcotte (1964)** se creó para predecir mortalidad de la cirugía de derivación portosistémica e incluía el estado nutricional; **Pugh (1973)** lo cambió por el tiempo de protrombina, en pacientes sometidos a transección esofágica.
 - **MELD (Malinchoc, 2000)** nació para predecir la sobrevida a 3 meses tras TIPS electivo; luego se validó para la lista de trasplante (2002).
 - Child-Pugh tiene techo y variables subjetivas (ascitis, encefalopatía); el MELD es objetivo pero ignora la ascitis, la sarcopenia y la hiponatremia (de ahí MELD-Na y MELD 3.0).
@@ -99,7 +105,7 @@ Fisiopatología: Al retirar la causa baja la presión portal, se restaura el eje
 Definición: Gradiente de presión venosa hepática (GPVH) > 5 mmHg. **≥ 10 mmHg**: HPCS (aparecen várices y descompensación). **≥ 12 mmHg**: riesgo de sangrado variceal. **≥ 20 mmHg** durante la hemorragia: alto riesgo de falla de control y muerte.
 Fisiopatología: La sangre portal busca la circulación sistémica: vena gástrica izquierda (coronaria) → várices esofágicas; gástricas cortas y posteriores → várices fúndicas; vena umbilical → cabeza de medusa; hemorroidales → várices rectales (no son hemorroides).
 Endoscopía: **Pequeñas < 5 mm, grandes > 5 mm.** Signos rojos: marcas en látigo (red wale), manchas rojo cereza y manchas hematoquísticas; predicen sangrado junto con el tamaño y el Child.
-Endoscopía: **Clasificación de Sarin**: GOV1 (continuación de las esofágicas por la curvatura menor; la más frecuente), GOV2 (hacia el fondo), IGV1 (fondo aislada) e IGV2 (ectópica gástrica o duodenal).
+Endoscopía: **Clasificación de Sarin**: GOV1 (continuación de las esofágicas por la curvatura menor; la más frecuente), GOV2 (hacia el fondo), IGV1 (fondo aislada) e IGV2 (aislada en otras zonas del estómago: cuerpo, antro o píloro).
 - **IGV1 aislada sin cirrosis**: buscar trombosis de la vena esplénica (hipertensión portal segmentaria o «sinistra»; pancreatitis o tumor de páncreas) — se cura con esplenectomía.
 - **GPVH normal con hipertensión portal**: causa presinusoidal (PSVD, trombosis portal, esquistosomiasis); el GPVH solo mide la hipertensión sinusoidal.
 - Las várices gástricas sangran menos pero más grave; la GOV2 e IGV1 se asocian a derivación gastrorrenal (candidatas a BRTO).
@@ -109,11 +115,13 @@ Definición: Dos causas de sangrado crónico (anemia ferropénica) en el cirrót
 Endoscopía: **GAVE**: franjas rojas longitudinales que convergen en el píloro («estómago en sandía», watermelon stomach) o patrón difuso puntiforme en panal, predominio antral. **Gastropatía portal**: patrón en mosaico o «piel de serpiente» con puntos rojos, predominio fúndico y del cuerpo proximal.
 Patología: **GAVE**: capilares de la mucosa dilatados con **trombos de fibrina**, **hiperplasia fibromuscular de la lámina propia** (proliferación de células fusiformes) y fibrohialinosis. **Gastropatía portal**: dilatación de capilares y vénulas mucosas y submucosas, sin trombos ni inflamación.
 Tratamiento: **GAVE**: argón plasma, ligadura con bandas o radiofrecuencia; **no responde a BBNS ni a TIPS** porque no depende de la presión portal; el trasplante la resuelve en el cirrótico. **Gastropatía portal**: BBNS y hierro; TIPS si persiste el sangrado.
+Fisiopatología: La **gastropatía portal** es congestiva: la presión portal dilata capilares y vénulas de la mucosa y altera su microcirculación, por eso mejora al bajar la presión (BBNS, TIPS). La **GAVE** no depende de la presión portal: se atribuye al trauma mecánico de la peristalsis antral (prolapso de mucosa) y a mediadores vasoactivos (gastrina, prostaglandina E2, péptido intestinal vasoactivo) que dilatan los capilares y estimulan la hiperplasia fibromuscular y los microtrombos; por eso se trata con ablación endoscópica.
 - GAVE se asocia a esclerosis sistémica (CREST), enfermedad renal crónica, trasplante de médula y mujeres mayores; solo ~30 % de los casos ocurre en cirrosis.
 - La biopsia distingue ambas cuando la endoscopía es ambigua (patrón difuso de GAVE frente a gastropatía grave).
 
 @ TIPS: indicaciones y selección :: TIPS
 Definición: Derivación entre una rama portal y una vena suprahepática a través del parénquima, con prótesis recubierta de PTFE (politetrafluoroetileno), hoy de 8 mm de preferencia.
+Fisiopatología: El TIPS reemplaza la resistencia intrahepática por una derivación de baja resistencia y baja el gradiente portosistémico. A cambio, la sangre portal (amonio, mercaptanos) llega a la circulación sistémica sin pasar por el hepatocito (**encefalopatía**), el hígado pierde perfusión portal (falla hepática con MELD alto) y aumenta bruscamente el **retorno venoso** y la precarga derecha (por eso se contraindica en insuficiencia cardíaca e hipertensión pulmonar). El aumento del volumen central suprime el sistema renina-angiotensina-aldosterona y mejora la natriuresis, lo que explica su efecto en la ascitis.
 - Meta hemodinámica: gradiente portosistémico < 12 mmHg o caída ≥ 50 %.
 - Encefalopatía post-TIPS en 30–50 %: edad, encefalopatía previa, sarcopenia y prótesis de mayor diámetro; el diámetro de 8 mm la reduce.
 - Contraindicaciones: insuficiencia cardíaca, insuficiencia tricuspídea grave, hipertensión pulmonar (PAPm > 45 mmHg), sepsis no controlada y quistes hepáticos múltiples. Bilirrubina > 5 mg/dL y MELD > 18–20 elevan la mortalidad.
@@ -123,9 +131,10 @@ Definición: Derivación entre una rama portal y una vena suprahepática a trav�
 Definición: Trombo en la porta o sus ramas; en el cirrótico se asocia a flujo lento (< 15 cm/s), gravedad de la cirrosis y factores locales.
 Imagen: **Cavernoma portal**: red de colaterales periportales que reemplaza a la porta, se establece en semanas a meses; marca trombosis crónica.
 Clínica: Aguda sin cirrosis: dolor abdominal, fiebre si es pileflebitis (Bacteroides, apendicitis o diverticulitis) y riesgo de isquemia mesentérica (dolor desproporcionado, acidosis láctica).
+Fisiopatología: Tríada de Virchow en el territorio portal: **estasis** (flujo lento o hepatófugo), **lesión endotelial** local (endotoxemia portal, procedimientos, tumor) e **hipercoagulabilidad rebalanceada** (menos proteína C y antitrombina, más factor VIII y von Willebrand). El INR alto no protege porque solo mide procoagulantes. El trombo reciente es fibrina recanalizable; cuando se organiza y se forma el **cavernoma**, la anticoagulación ya no recanaliza.
 - **Colangiopatía portal (biliopatía portal)**: compresión biliar por las colaterales del cavernoma; ictericia o colangitis.
 - Trombo que realza con contraste o expande la vena: trombo tumoral (HCC), no blando.
-- Clasificación de Yerdel (grados 1–4) para el trasplante: el grado 4 (porta, mesentérica y esplénica completas) complica la anastomosis.
+- Clasificación de Yerdel (grados 1–4) para el trasplante: el grado 4 (trombosis completa de la porta y de la mesentérica superior proximal y distal) complica la anastomosis.
 
 @ Enfermedad vascular hepática no cirrótica (Baveno VIII · VALDIG) :: Budd-Chiari
 Definición: Obstrucción del flujo venoso hepático desde las vénulas suprahepáticas hasta la desembocadura de la cava inferior en la aurícula, excluyendo causas cardíacas y el síndrome de obstrucción sinusoidal.
@@ -133,6 +142,7 @@ Clínica: Tríada de dolor abdominal, ascitis y hepatomegalia; forma aguda, suba
 Laboratorio: Ascitis con **proteínas > 2,5 g/dL y GASA ≥ 1,1** (como la cardíaca).
 Patología: Congestión centrolobulillar, hemorragia y necrosis en **zona 3** («hígado en nuez moscada»), con fibrosis que progresa de la vena central.
 Imagen: Hipertrofia del caudado (drena directo a la cava), ausencia de flujo suprahepático y nódulos regenerativos benignos que imitan HCC.
+Fisiopatología: La obstrucción del drenaje eleva la presión sinusoidal y produce **congestión y necrosis en zona 3**, la peor oxigenada. El sinusoide congestivo conserva sus fenestras y deja pasar proteínas: ascitis con **GASA alto y proteínas altas**. El **caudado** drena directo a la cava por venas propias y se hipertrofia como vía de escape. La neoplasia mieloproliferativa puede pasar inadvertida porque el hiperesplenismo y la hemodilución normalizan el hemograma.
 - **Causa más frecuente: neoplasia mieloproliferativa** (JAK2 V617F en ~40 %; buscar CALR y MPL si es negativo); SAF, HPN, anticonceptivos y embarazo.
 - Manejo escalonado: anticoagulación → angioplastia o stent de estenosis cortas → TIPS → trasplante.
 
@@ -140,6 +150,7 @@ Imagen: Hipertrofia del caudado (drena directo a la cava), ausencia de flujo sup
 Definición: Daño del endotelio sinusoidal con obstrucción de las vénulas centrales (antes «enfermedad venooclusiva»).
 Clínica: Hepatomegalia dolorosa, ascitis, alza de peso e ictericia tras acondicionamiento de trasplante de progenitores; criterios de Baltimore (bilirrubina ≥ 2 mg/dL más 2 de hepatomegalia dolorosa, ascitis y aumento de peso ≥ 5 % en 21 días).
 Patología: Daño endotelial y congestión sinusoidal en zona 3, con obliteración fibrosa de las vénulas centrales.
+Fisiopatología: El tóxico daña primero a las **células endoteliales sinusoidales** de la zona 3, que tiene más metabolismo por CYP y menos glutatión: las células se redondean y se desprenden, los eritrocitos disecan el espacio de Disse y el detritus obstruye el flujo hacia la vénula central. Resulta una **hipertensión portal postsinusoidal** con hepatomegalia dolorosa, ascitis e ictericia. El **defibrotide** protege el endotelio y tiene efecto profibrinolítico.
 - **Causas**: busulfán y ciclofosfamida (trasplante de médula), **oxaliplatino** (hígado «azul» en la hepatectomía por metástasis colorrectales), azatioprina y **alcaloides de pirrolizidina** (tés de hierbas, Senecio).
 - Tratamiento específico: **defibrotide**.
 
@@ -147,12 +158,14 @@ Patología: Daño endotelial y congestión sinusoidal en zona 3, con obliteraci�
 Definición: Enfermedad vascular porto-sinusoidal (PSVD): hipertensión portal o lesiones vasculares típicas sin cirrosis en una biopsia adecuada.
 Patología: **Venopatía portal obliterativa** (vénulas portales estrechas o ausentes), **hiperplasia nodular regenerativa** (nódulos sin fibrosis que se ven con tinción de reticulina) y fibrosis septal incompleta.
 Laboratorio: Perfil hepático normal o casi normal con trombocitopenia y várices; rigidez hepática baja (< 10 kPa) con rigidez esplénica alta.
+Fisiopatología: La **venopatía portal obliterativa** (daño endotelial por fármacos, mecanismos inmunes o microtrombosis) deja una perfusión portal heterogénea: los acinos mal perfundidos se atrofian y los bien perfundidos proliferan, lo que da la **hiperplasia nodular regenerativa** sin septos fibrosos. El bloqueo es **presinusoidal**: GPVH normal o poco elevado, rigidez hepática baja y función conservada, con riesgo de trombosis portal secundaria por flujo lento.
 - El GPVH está **normal o subestima** la presión portal porque el bloqueo es presinusoidal.
 - Asociaciones: tiopurinas (sobre todo tioguanina), oxaliplatino, didanosina, inmunodeficiencia común variable, VIH, celíaca, EII y trombofilias.
 
 @ Enfermedad vascular hepática no cirrótica (Baveno VIII · VALDIG) :: Telangiectasia hemorrágica hereditaria
 Definición: Enfermedad de Rendu-Osler-Weber (ENG, ACVRL1); criterios de Curaçao: epistaxis recurrente, telangiectasias mucocutáneas, malformaciones arteriovenosas viscerales e historia familiar (≥ 3 = definitiva).
 Clínica: Malformaciones hepáticas en hasta 70 % (la mayoría asintomáticas): insuficiencia cardíaca de alto gasto, hipertensión portal, isquemia biliar y encefalopatía.
+Fisiopatología: Las mutaciones de **ENG** (HHT1) y **ACVRL1/ALK1** (HHT2) alteran la señalización endotelial de TGF-β y BMP9, y la angiogénesis forma conexiones arteriovenosas directas sin lecho capilar. En el hígado (más en ACVRL1) hay tres tipos de shunt: arteria hepática → vena hepática (**alto gasto**), arteria hepática → porta (**hipertensión portal**) y porta → vena hepática (**encefalopatía**). La vía biliar depende solo de la arteria hepática, por eso el robo arterial causa **isquemia biliar**.
 - **No biopsiar** el hígado (riesgo de hemorragia); diagnóstico por TC o Doppler.
 - Telangiectasias en labios, lengua y dedos, distintas de las arañas vasculares de la cirrosis (no tienen arteriola central).
 
@@ -161,6 +174,7 @@ Clínica: Malformaciones hepáticas en hasta 70 % (la mayoría asintomáticas): 
 Examen físico: La **matidez cambiante** aparece con ~1.500 mL; el signo del charco detecta ~120 mL. Ecografía si hay duda.
 Examen físico: Punción en el **cuadrante inferior izquierdo** (pared más delgada y más líquido que en la línea media; el ciego es menos móvil a la izquierda), 2 traveses de dedo medial y cefálico a la espina ilíaca anterosuperior, evitando la vaina de los rectos (vasos epigástricos inferiores).
 Laboratorio: **GASA ≥ 1,1 g/dL** = hipertensión portal. Con proteínas ≥ 2,5 g/dL: cardíaca o Budd-Chiari; < 2,5: cirrosis. GASA < 1,1: carcinomatosis, tuberculosis, pancreática o nefrótica.
+Fisiopatología: La hipertensión portal sinusoidal eleva la presión hidrostática y la producción de linfa, y la **vasodilatación esplácnica** (óxido nítrico) activa renina-angiotensina-aldosterona, simpático y vasopresina, con retención renal de sodio y agua. El **GASA ≥ 1,1 g/dL** refleja ese gradiente hidrostático; con proteínas ≥ 2,5 g/dL el sinusoide no está capilarizado y deja pasar proteínas (cardíaca, Budd-Chiari).
 - **No es contraindicación** la coagulopatía ni la trombocitopenia; sí la CID clínica y la hiperfibrinólisis.
 - **Peritonitis secundaria** (criterios de Runyon, 2 de 3): proteínas > 1 g/dL, glucosa < 50 mg/dL, LDH > LSN sérico; cultivo polimicrobiano; CEA > 5 ng/mL o FA > 240 U/L sugieren perforación.
 - **Tuberculosa**: linfocitos, proteínas altas, ADA > 40 U/L; la citología es la clave de la carcinomatosis peritoneal (sensibilidad ~96 %).
@@ -170,6 +184,7 @@ Laboratorio: **GASA ≥ 1,1 g/dL** = hipertensión portal. Con proteínas ≥ 2,
 Definición: PMN ≥ 250/mm³ en líquido ascítico sin foco intraabdominal quirúrgico. **Bacterascitis**: cultivo positivo con PMN < 250.
 Clínica: Hasta un tercio es asintomática: paracentesis a todo cirrótico con ascitis que se hospitaliza, aunque no tenga fiebre ni dolor.
 Laboratorio: Inocular **10 mL en frascos de hemocultivo al lado de la cama** sube el rendimiento a ~80 %. Gérmenes: E. coli, Klebsiella, estreptococos; aumentan los multirresistentes en la nosocomial.
+Fisiopatología: **Translocación bacteriana** desde el intestino (sobrecrecimiento, mayor permeabilidad, inmunidad de mucosa deficiente) en un huésped con disfunción inmune asociada a cirrosis. La ascitis con **proteínas < 1,5 g/dL** tiene poca actividad opsónica y de complemento; la respuesta inflamatoria agrava la vasodilatación y precipita la lesión renal.
 - **Albúmina 1,5 g/kg el día 1 y 1 g/kg el día 3** reduce el síndrome hepatorrenal y la mortalidad (Sort, NEJM 1999), sobre todo con bilirrubina > 4 mg/dL o creatinina > 1 mg/dL.
 - Falla de tratamiento: caída de PMN < 25 % en la paracentesis de control a las 48 h.
 
@@ -183,11 +198,13 @@ Fisiopatología: Hipervolémica y dilucional: la vasodilatación esplácnica act
 Definición: Lesión renal funcional por vasoconstricción renal extrema en el contexto de vasodilatación esplácnica, sin respuesta a la expansión con albúmina y sin otra causa.
 Patología: **Riñones histológicamente normales**: trasplantados a otro receptor funcionan (observación clásica de Koppel, 1969), y la función se recupera tras el trasplante hepático.
 Laboratorio: Sodio urinario < 10 mmol/L y FENa < 0,2 % sugieren causa funcional; el NGAL urinario alto orienta a necrosis tubular aguda.
+Fisiopatología: Vasodilatación esplácnica, inflamación sistémica y gasto cardíaco que no puede aumentar llevan a una activación máxima de renina-angiotensina, simpático y endotelina, con **vasoconstricción de la arteriola aferente**. La terlipresina (agonista **V1**) contrae el lecho esplácnico, devuelve volumen efectivo y recupera la presión de perfusión renal.
 - Terlipresina: contraindicada con SpO₂ < 90 %, isquemia coronaria o periférica y sobrecarga de volumen; con creatinina ≥ 5 mg/dL el beneficio es mínimo.
 - La infusión continua de terlipresina tiene menos efectos adversos que los bolos.
 
 @ Hidrotórax hepático y hernia umbilical :: Hidrotórax hepático
 Definición: Derrame pleural trasudado (> 500 mL) en cirrótico sin causa cardiopulmonar; **derecho en ~85 %**, por defectos en la porción tendinosa del diafragma.
+Fisiopatología: La presión intraabdominal positiva y la intratorácica negativa impulsan la ascitis a través de **defectos del centro tendinoso del diafragma** (más delgado a derecha). La pleura reabsorbe mucho menos que el peritoneo, por eso el derrame puede ser grande con poca o ninguna ascitis.
 - **Tubo pleural contraindicado** (pérdida de proteínas, infección, fístula); toracocentesis evacuadora y TIPS si es refractario.
 - **Empiema bacteriano espontáneo**: PMN pleurales > 500/mm³, o cultivo positivo con PMN > 250.
 - **Síndrome de Flood**: rotura espontánea de la hernia umbilical con salida de ascitis; urgencia quirúrgica.
@@ -198,6 +215,7 @@ Clínica: **West Haven**: I (alteración del sueño, atención disminuida, eufor
 Examen físico: **Asterixis** (flapping): mioclonía negativa por pérdida intermitente del tono postural, con muñecas en dorsiflexión; no es exclusiva (uremia, hipercapnia). Fetor hepaticus, hiperreflexia y Babinski en grados avanzados.
 Patología: **Astrocitos de Alzheimer tipo II** (núcleo grande, pálido y vacío): el astrocito metaboliza el amonio a glutamina y se edematiza; las neuronas están casi indemnes.
 Imagen: RM con **hiperintensidad en T1 de los globos pálidos** por depósito de manganeso; se revierte tras el trasplante.
+Fisiopatología: El amonio que el hígado no depura (insuficiencia hepatocelular y shunt) llega al **astrocito**, que lo convierte en **glutamina** con la glutamina sintetasa: edema astrocitario de bajo grado, estrés oxidativo y mayor tono GABAérgico. La **inflamación sistémica** potencia el efecto del amonio, y el **músculo** es su principal vía extrahepática de depuración.
 - **Amonio normal** en sospecha de encefalopatía manifiesta tiene alto valor predictivo negativo: buscar otra causa. No se usa para graduar ni seguir.
 - La encefalopatía mínima se diagnostica con tests psicométricos (PHES, Stroop/EncephalApp, frecuencia crítica de parpadeo) y afecta la conducción de vehículos.
 - Degeneración hepatocerebral adquirida: parkinsonismo y ataxia irreversibles en cirróticos con grandes derivaciones.
@@ -235,6 +253,7 @@ Fisiopatología: Cae la síntesis de factores procoagulantes y anticoagulantes (
 @ Nutrición, sarcopenia y fragilidad :: Sarcopenia y nutrición
 Definición: Pérdida de masa y función muscular; índice muscular en L3 < 50 cm²/m² en hombres y < 39 cm²/m² en mujeres.
 Examen físico: Atrofia de temporales y de la musculatura interósea de la mano; el peso engaña por ascitis y edema (usar peso seco).
+Fisiopatología: **Ayuno acelerado** (poco glucógeno hepático: tras una noche se recurre a aminoácidos musculares), **hiperamonemia** que induce miostatina e inhibe mTOR en el músculo, baja ingesta, hipogonadismo e inflamación. Menos músculo significa menos depuración de amonio y más encefalopatía.
 - **No restringir proteínas** en encefalopatía: 1,2–1,5 g/kg/día; 35–40 kcal/kg/día y colación nocturna rica en carbohidratos.
 - La sarcopenia predice mortalidad en lista, infecciones y encefalopatía post-TIPS, independiente del MELD.
 - Alcohol: tiamina antes de la glucosa (Wernicke); déficit frecuente de zinc, vitamina D, ácido fólico y magnesio.
@@ -243,6 +262,7 @@ Examen físico: Atrofia de temporales y de la musculatura interósea de la mano;
 Definición: **SHP**: hipoxemia (PaO₂ < 80 mmHg o gradiente A-a ≥ 15 mmHg; ≥ 20 en ≥ 65 años) por dilataciones vasculares intrapulmonares. **HPoP**: hipertensión arterial pulmonar precapilar (PAPm > 20 mmHg, RVP > 2 UW, presión de enclavamiento ≤ 15) en hipertensión portal.
 Examen físico: SHP: **platipnea** (disnea al pasar a de pie) y **ortodesoxia** (desaturación de pie), por predominio de las dilataciones en las bases; hipocratismo, cianosis y arañas vasculares abundantes.
 Imagen: **Ecocardiograma con burbujas**: el contraste aparece en la aurícula izquierda después de 3 ciclos cardíacos (shunt intrapulmonar; antes de 3 = intracardíaco).
+Fisiopatología: **SHP**: exceso de óxido nítrico pulmonar (endotelina-1 sobre receptores ETB, macrófagos intravasculares, angiogénesis por VEGF) que dilata los capilares y produce desequilibrio V/Q y limitación de la difusión, mayor en las bases. **HPoP**: el hígado deja de depurar vasoconstrictores (endotelina-1, serotonina, tromboxano) y el flujo hiperdinámico daña el endotelio, con remodelado arteriolar similar al de la hipertensión arterial pulmonar idiopática.
 - SHP: gravedad por PaO₂ (≥ 80 leve, 60–80 moderado, 50–60 grave, < 50 muy grave); el trasplante lo revierte y PaO₂ < 60 da puntos de excepción.
 - HPoP: **PAPm ≥ 50 mmHg contraindica el trasplante**; con tratamiento vasodilatador se trasplanta si baja a PAPm < 35 con RVP < 5 UW. Los BBNS empeoran la HPoP.
 - Miocardiopatía cirrótica: respuesta contráctil atenuada al estrés, disfunción diastólica y QT prolongado; se desenmascara con TIPS o trasplante.
@@ -252,6 +272,7 @@ Imagen: **Ecocardiograma con burbujas**: el contraste aparece en la aurícula iz
 Definición: Esteatosis (> 5 % de hepatocitos o por imagen) con **al menos 1 de 5 criterios cardiometabólicos**: IMC ≥ 25 (≥ 23 en asiáticos) o cintura > 94/80 cm; glicemia ≥ 100 mg/dL, HbA1c ≥ 5,7 %, DM2 o tratamiento; PA ≥ 130/85 o tratamiento; triglicéridos ≥ 150 mg/dL o tratamiento; HDL < 40/50 mg/dL o tratamiento. Alcohol < 20 g/día en mujeres y < 30 g/día en hombres.
 Examen físico: Obesidad central, **acantosis nigricans** (cuello y axilas: resistencia a la insulina), acrocordones, hipertensión. Buscar el resto del síndrome: **apnea obstructiva del sueño**, **ovario poliquístico**, hipotiroidismo, hipogonadismo, psoriasis y DM2.
 Laboratorio: **Hiperferritinemia dismetabólica**: ferritina alta con saturación de transferrina normal; no es sobrecarga de hierro (sí lo es si la saturación es ≥ 45 %).
+Fisiopatología: Los cinco criterios cardiometabólicos son marcadores de **resistencia a la insulina**: el tejido adiposo resistente libera ácidos grasos libres sin freno y la hiperinsulinemia activa la **lipogénesis de novo** (SREBP-1c), de modo que el hígado recibe y fabrica más grasa de la que oxida o exporta como VLDL. **PNPLA3 I148M** (atrapa los triglicéridos en la gota lipídica) y **TM6SF2** (reduce la secreción de VLDL) bajan el umbral para que esa sobrecarga se haga lipotóxica, y explican el MASLD en delgados y su frecuencia en población hispana.
 - **Primera causa de muerte: cardiovascular**, luego cánceres extrahepáticos y recién después la hepática. La fibrosis es lo que predice la mortalidad hepática.
 - Genética: PNPLA3 I148M (más frecuente en hispanos, la población con mayor prevalencia) y TM6SF2.
 - MetALD: 140–350 g/semana en mujeres y 210–420 g/semana en hombres. MASLD «delgada» (lean): peor pronóstico relativo, no benigna.
@@ -269,6 +290,7 @@ Patología: **Macrovesicular**: una gran vacuola (o pocas gotas medianas) que **
 Patología: **Microvesicular**: múltiples gotas finas que dejan el **núcleo central** y un citoplasma espumoso. Traduce **falla mitocondrial de la β-oxidación** y es de mal pronóstico: falla hepática, hipoglicemia, acidosis láctica e hiperamonemia. Causas: **hígado graso agudo del embarazo**, **síndrome de Reye** (aspirina en niños con virosis), **valproato**, tetraciclinas EV en dosis altas, análogos de nucleósidos antiguos (didanosina, estavudina, zidovudina), cocaína y la **degeneración espumosa alcohólica**.
 Patología: La grasa microvesicular puede pasar inadvertida con hematoxilina-eosina: se confirma con **Oil Red O** en tejido congelado (la fijación en parafina disuelve los lípidos).
 Patología: **MASH**: esteatosis + inflamación lobulillar + **balonamiento hepatocitario** (± cuerpos de Mallory-Denk), con predominio en **zona 3**; fibrosis **perisinusoidal o pericelular en zona 3** («en alambre de gallinero», chicken-wire). En niños el patrón es periportal (zona 1). Núcleos glucogenados frecuentes en diabetes.
+Fisiopatología: La esteatosis **macrovesicular** es un desbalance crónico de entrada y salida de triglicéridos con mitocondrias funcionantes; la **microvesicular** traduce un **bloqueo agudo de la β-oxidación mitocondrial** (déficit de LCHAD fetal en el hígado graso del embarazo, valproato, tetraciclinas, análogos de nucleósidos que inhiben la DNA polimerasa γ), con caída de la producción de ATP y de cetonas: de ahí la hipoglicemia, la acidosis láctica y la hiperamonemia. El **balonamiento** de MASH refleja daño del citoesqueleto (pérdida de queratinas 8/18) y la fibrosis empieza en la **zona 3** porque ahí la lipotoxicidad y el estrés oxidativo son mayores.
 - **NAS** (NAFLD Activity Score): esteatosis 0–3, inflamación lobulillar 0–3, balonamiento 0–2. Gradúa actividad, pero **no diagnostica MASH** por sí solo: el diagnóstico es por patrón.
 - **Fibrosis de Kleiner**: F1 perisinusoidal en zona 3, F2 + portal o periportal, F3 puentes, F4 cirrosis.
 - **«MASH quemada» (burnt-out)**: en la cirrosis avanzada la grasa desaparece; muchas cirrosis «criptogénicas» son MASH.
@@ -277,6 +299,7 @@ Patología: **MASH**: esteatosis + inflamación lobulillar + **balonamiento hepa
 Examen físico: Contractura de Dupuytren, hipertrofia parotídea, ginecomastia, telangiectasias abundantes, neuropatía periférica y signos de desnutrición.
 Laboratorio: AST/ALT > 2 con AST rara vez > 300 U/L, GGT alta, VCM elevado, hipertrigliceridemia, IgA alta.
 Laboratorio: Biomarcadores de consumo: **fosfatidiletanol (PEth)** en sangre detecta las últimas 2–4 semanas; **etilglucurónido urinario**, los últimos 3–5 días; la transferrina deficiente en carbohidratos (CDT), consumo sostenido.
+Fisiopatología: El patrón **AST/ALT > 2** se debe a que el alcohol depleta el **piridoxal 5-fosfato**, cofactor que la ALT necesita más que la AST, y a que daña mitocondrias, donde reside la isoenzima mitocondrial de la AST. El **VCM alto** se debe a toxicidad directa sobre la médula y al déficit de folato, la **GGT** sube por inducción enzimática microsomal y el **PEth** es útil porque solo se forma en presencia de etanol (fosfolipasa D sobre la fosfatidilcolina de la membrana del eritrocito).
 - **Síndrome de Zieve**: ictericia, anemia hemolítica e hiperlipidemia tras un consumo intenso.
 - Riesgo hepático con consumo sostenido > 20 g/día en mujeres y > 30 g/día en hombres (umbral que separa MASLD de MetALD).
 
@@ -284,6 +307,7 @@ Laboratorio: Biomarcadores de consumo: **fosfatidiletanol (PEth)** en sangre det
 Definición: Criterios NIAAA de probable HAA: ictericia de inicio < 8 semanas, consumo > 40 (mujeres) o 60 g/día (hombres) por ≥ 6 meses con < 60 días de abstinencia, bilirrubina > 3 mg/dL, AST > 50 U/L, AST/ALT > 1,5 y ambas < 400 U/L.
 Clínica: Ictericia, fiebre, leucocitosis, hepatomegalia dolorosa y a veces **soplo hepático**; puede imitar una colangitis.
 Patología: **Balonamiento**, **cuerpos de Mallory-Denk** (hialina alcohólica: citoqueratinas agregadas), **infiltrado neutrofílico con satelitosis** (neutrófilos rodeando hepatocitos con Mallory), **fibrosis pericelular en zona 3**, megamitocondrias y bilirrubinostasis; a veces esclerosis hialina central.
+Fisiopatología: Los **cuerpos de Mallory-Denk** son queratinas 8/18 mal plegadas y ubiquitinadas que se agregan cuando el estrés oxidativo y los aductos de acetaldehído superan al proteasoma. Esos hepatocitos y el lipopolisacárido portal activan a las células de Kupffer, que liberan **IL-8 y CXCL1**: el neutrófilo que rodea al hepatocito dañado (**satelitosis**) es el efector. La fiebre y la leucocitosis sin infección son la expresión sistémica de esa inflamación, y la **bilirrubinostasis** con reacción ductular marca la falla de la regeneración hepatocitaria, por eso predice peor pronóstico.
 - La biopsia (transyugular) se reserva para dudas diagnósticas; la bilirrubinostasis y la ausencia de megamitocondrias marcan peor pronóstico.
 - Cuerpos de Mallory-Denk no son exclusivos: también en MASH, Wilson, CBP, amiodarona y HCC.
 
@@ -292,6 +316,7 @@ Patología: **Balonamiento**, **cuerpos de Mallory-Denk** (hialina alcohólica: 
 Laboratorio: **HBsAg**: infección (> 6 meses = crónica). **IgM anti-HBc**: aguda (o reactivación grave). **Anti-HBc IgG aislado**: infección resuelta con anti-HBs perdido, infección oculta (DNA bajo) o falso positivo. **Anti-HBs ≥ 10 mUI/mL**: inmunidad. **HBeAg**: replicación alta; el mutante precore o del promotor basal produce hepatitis HBeAg negativa con DNA alto.
 Patología: **Hepatocitos en vidrio esmerilado** (ground-glass: HBsAg acumulado en el retículo endoplásmico; tinción de orceína de Shikata o inmunohistoquímica) y **núcleos «en arena»** (sanded nuclei: HBcAg).
 Clínica: Extrahepáticas: **poliarteritis nodosa**, **glomerulonefritis membranosa** (más en niños) y pródromo de enfermedad del suero (artralgias, urticaria, fiebre) en la aguda.
+Fisiopatología: Cada marcador corresponde a una proteína viral: el **HBsAg** es la envoltura, producida en exceso (partículas vacías) tanto por el cccDNA como por el DNA integrado; el **HBcAg** forma la cápside y queda dentro del hepatocito, por eso en suero solo se mide su anticuerpo; el **HBeAg** es una forma secretada de la proteína precore que refleja transcripción activa del cccDNA. El **vidrio esmerilado** es retículo endoplásmico distendido por HBsAg. La poliarteritis nodosa y la glomerulonefritis membranosa son enfermedades por **inmunocomplejos** (HBsAg o HBeAg con su anticuerpo) depositados en vasos y glomérulos.
 - El VHB causa HCC **sin cirrosis** (integración del DNA viral): vigilancia en hombres asiáticos > 40 años, mujeres asiáticas > 50, africanos > 20 y con historia familiar de HCC.
 - Reactivación con rituximab (anti-CD20): riesgo alto incluso con HBsAg negativo y anti-HBc positivo.
 - HBsAg cuantitativo < 1.000 UI/mL con DNA < 2.000 en HBeAg negativo: infección inactiva de bajo riesgo.
@@ -299,12 +324,14 @@ Clínica: Extrahepáticas: **poliarteritis nodosa**, **glomerulonefritis membran
 @ Hepatitis B :: Hepatitis B: ¿vacuna o infección pasada?
 Definición: La **vacuna** contiene solo **HBsAg recombinante** (producido en levadura; antígeno de superficie, partícula sin DNA viral) y **no contiene antígeno core**. Por eso el vacunado tiene **anti-HBs aislado**, y el **anti-HBc solo aparece por contacto con el virus**: es el marcador de infección natural.
 Laboratorio: **HBsAg − / anti-HBc + / anti-HBs +** = infección **resuelta**, inmunidad natural (aunque se haya vacunado después). **HBsAg − / anti-HBc − / anti-HBs ≥ 10 mUI/mL** = vacunado. **HBsAg − / anti-HBc − / anti-HBs −** = susceptible: vacunar. **Anti-HBc + aislado** = resuelta con anti-HBs perdido, oculta o falso positivo: DNA y, si es negativo, una dosis de vacuna y medir anti-HBs.
+Fisiopatología: La vacuna expone al sistema inmune solo a la proteína S, que induce anti-HBs neutralizante; el **anti-HBc** requiere que el virus haya entrado al hepatocito y producido cápside, por eso es el marcador de infección natural. Tras la resolución, los linfocitos T y B de memoria mantienen silencioso al **cccDNA** que sigue en el núcleo; si se eliminan los linfocitos B (rituximab) o se suprimen los T, el virus vuelve a replicar (**seroconversión reversa**).
 - Infección resuelta no es erradicación: el **cccDNA persiste** en el núcleo del hepatocito; con rituximab, quimioterapia o trasplante puede reactivarse (seroconversión reversa).
 - Trampas: HBsAg transitoriamente positivo hasta ~2–3 semanas tras la vacuna; inmunoglobulina IV o anti-hepatitis B y transfusiones pueden dar anti-HBs y anti-HBc pasivos.
 - Las vacunas nuevas tampoco tienen core: Heplisav-B (HBsAg + adyuvante CpG 1018, 2 dosis) y la de tres antígenos (S, pre-S1 y pre-S2). En Chile, la vacuna está en el Programa Nacional de Inmunizaciones (hexavalente del lactante).
 
 @ Hepatitis D (delta) :: Hepatitis D
 Definición: Virus RNA defectuoso que usa el HBsAg como envoltura: solo existe con VHB.
+Fisiopatología: En la **coinfección** el control del VHB arrastra al VHD (sin HBsAg el VHD no puede ensamblarse), por eso cura en más de 90 %; en la **sobreinfección** el VHD encuentra un HBsAg abundante y persistente que le permite propagarse, y cronifica. El VHD suele **suprimir la replicación del VHB**: el DNA-VHB bajo no indica enfermedad leve, y por eso los análogos solo se usan si hay replicación de VHB o cirrosis.
 - **Coinfección** (VHB y VHD juntos): cura en > 90 %. **Sobreinfección** de un portador de VHB: cronifica en ~90 % y es la hepatitis viral crónica más agresiva.
 - Pedir anti-VHD a todo HBsAg positivo; si es positivo, RNA-VHD.
 - Bulevirtida bloquea el receptor de entrada NTCP; los análogos de nucleósidos no actúan sobre el VHD.
@@ -314,6 +341,7 @@ Clínica: **Crioglobulinemia mixta tipo II** (IgM monoclonal con factor reumatoi
 Clínica: **Linfoma B no Hodgkin** (esplénico de zona marginal: remite con antivirales), **porfiria cutánea tarda** (ampollas y fragilidad en el dorso de las manos expuestas al sol), liquen plano oral, DM2 y resistencia a la insulina.
 Patología: **Agregados o folículos linfoides portales**, daño de conductos biliares (lesión de Poulsen) y esteatosis macrovesicular, sobre todo con **genotipo 3** (efecto viral directo).
 Laboratorio: Anti-VHC positivo con RNA negativo: infección resuelta (o falso positivo). La respuesta virológica sostenida a las 12 semanas equivale a cura.
+Fisiopatología: El VHC estimula de forma crónica a los **linfocitos B** (la glicoproteína E2 se une a CD81, que baja su umbral de activación) y favorece clones B productores de una **IgM monoclonal con actividad de factor reumatoide**, que forma con la IgG policlonal y el RNA viral **crioglobulinas**; estas precipitan en vasos pequeños, consumen complemento (C4 bajo) y dañan piel, glomérulo y nervio. Esa misma expansión clonal explica el linfoma de zona marginal, que regresa al eliminar el estímulo antigénico con AAD. La esteatosis del **genotipo 3** se debe a que su proteína core inhibe la secreción de VLDL.
 - Después de la RVS el anti-VHC queda positivo de por vida: la reinfección se diagnostica con RNA.
 - Con cirrosis la **vigilancia de HCC continúa** tras la cura.
 - Pedir HBsAg y anti-HBc antes de los AAD: reactivación de VHB durante el tratamiento.
@@ -321,6 +349,7 @@ Laboratorio: Anti-VHC positivo con RNA negativo: infección resuelta (o falso po
 @ Hepatitis E y A :: Hepatitis E y A
 Definición: VHE: virus RNA; genotipos 1 y 2 de transmisión hídrica (Asia, África); **genotipo 3 zoonótico** (cerdo, jabalí, ciervo, carne poco cocida) en países desarrollados.
 Clínica: **Neurológicas del VHE**: síndrome de Guillain-Barré y **amiotrofia neurálgica** (Parsonage-Turner); también glomerulonefritis.
+Fisiopatología: El daño de VHA y VHE es **inmunomediado** (linfocitos T contra hepatocitos infectados), no citopático: por eso la hepatitis aparece cuando aparecen los anticuerpos y es más grave en adultos mayores y en hepatópatas. La cronicidad del **genotipo 3** en el trasplantado se debe a la falta de respuesta T específica, especialmente con tacrolimus; la gravedad del **genotipo 1 en el embarazo** se atribuye a la inmunomodulación Th2, a las hormonas del embarazo que favorecen la replicación viral y a la infección placentaria.
 - **Genotipo 1 en el embarazo**: falla hepática aguda con mortalidad de 20–25 % en el tercer trimestre.
 - **Genotipo 3 cronifica en inmunosuprimidos** (trasplantados): reducir inmunosupresión y ribavirina.
 - VHA: fecal-oral, IgM anti-VHA; más grave en > 50 años y con hepatopatía crónica. Vacunar a todo hepatópata crónico no inmune.
@@ -332,6 +361,7 @@ Clínica: Mujer de cualquier edad, con picos en adolescencia y a los 40–60 añ
 Patología: **Hepatitis de interfase linfoplasmocitaria** (antes «necrosis en sacabocado»), con **células plasmáticas abundantes**, **emperipolesis** (linfocito dentro del hepatocito) y **rosetas hepatocitarias**. En la presentación aguda: **necrosis centrolobulillar (zona 3)** y hepatitis panlobulillar. El consenso IAIHG 2022 resta especificidad a la emperipolesis y las rosetas: basta hepatitis portal linfoplasmocitaria con interfase o hepatitis lobulillar más que leve, sin rasgos de otra enfermedad.
 Laboratorio: **IgG elevada** (aislada, no las otras inmunoglobulinas); **anti-SLA/LP**, el autoanticuerpo más específico, marca mayor gravedad y recaída. Hasta 20 % es seronegativa.
 Tratamiento: **Cuándo esperar respuesta**: caída ≥ 50 % de las transaminasas a las **4 semanas** (si no, «no respuesta»: replantear el diagnóstico o la adherencia); normalización de transaminasas e IgG a los **6 meses** (respuesta completa). La **remisión histológica se atrasa 3–8 meses** o más respecto de la bioquímica. **HAI aguda grave**: si INR y bilirrubina (MELD) no mejoran en **7 días** de corticoides o empeoran antes, derivar a trasplante.
+Fisiopatología: La **IgG alta** y los plasmocitos de la interfase reflejan la activación de linfocitos B que acompaña al ataque T contra el hepatocito; los ANA y anti-músculo liso son marcadores, no la causa del daño. En la tipo 2 el blanco es el **CYP2D6**: el VHC comparte secuencias con él (mimetismo molecular) y por eso puede inducir anti-LKM1. Los fármacos que inducen HAI-like actúan como haptenos o modifican proteínas hepatocitarias y generan una respuesta dirigida contra el fármaco, que se apaga al retirarlo; por eso no recaen.
 - **Fármacos que inducen HAI** (HAI-like): **nitrofurantoína y minociclina** (los clásicos, ~90 % de los casos), metildopa, hidralazina, estatinas, anti-TNF (infliximab), interferón y diclofenaco. Se comportan igual en la biopsia, pero **no recaen al retirar los corticoides**.
 - **Hepatitis por inhibidores de punto de control**: menos células plasmáticas, IgG normal y autoanticuerpos negativos; no es HAI.
 - **Sobreposición HAI-CBP** (criterios de París, 2 de 3 de cada una): CBP con FA ≥ 2 × LSN o GGT ≥ 5 ×, AMA ≥ 1:40, lesión ductal florida; HAI con ALT ≥ 5 × LSN, IgG ≥ 2 × LSN o anti-músculo liso, y hepatitis de interfase moderada a grave (obligatoria).
@@ -343,6 +373,7 @@ Definición: Colangitis destructiva crónica no supurativa de los **conductos in
 Clínica: **Fatiga** (el síntoma más frecuente; no mejora con AUDC) y **prurito** (palmas y plantas, de predominio nocturno, no se relaciona con la gravedad, puede preceder a la ictericia por años y empeora en el tercer trimestre del embarazo). Xantelasmas y xantomas, hiperpigmentación cutánea, síndrome seco frecuente (Sjögren), Raynaud, esclerodermia limitada (anti-centrómero), tiroiditis y celiaquía.
 Patología: **Lesión ductal florida**: conducto interlobulillar rodeado de linfocitos y células plasmáticas, con **granulomas periductales**. Luego **ductopenia** (pérdida de conductos en > 50 % de los espacios porta), proliferación ductular, colestasis periportal (depósito de cobre, cuerpos de Mallory) y cirrosis biliar. Estadios de Ludwig y Scheuer (I–IV) o de Nakanuma.
 Laboratorio: **AMA (anti-M2, contra PDC-E2) ≥ 1:40** en ~95 %; IgM elevada; FA alta. **AMA negativa**: ANA específicos **anti-sp100** (patrón de «múltiples puntos nucleares») y **anti-gp210** (patrón de membrana nuclear o anillo; peor pronóstico); también anti-KLHL12 y anti-hexoquinasa 1.
+Fisiopatología: Los AMA reconocen el **PDC-E2**, que el colangiocito biliar pequeño expone intacto al morir por apoptosis; la pérdida del **«paraguas de bicarbonato»** (AE2 reducido) deja que los ácidos biliares hidrofóbicos dañen al colangiocito y perpetúa la lesión. La ductopenia reduce la excreción biliar: se retienen ácidos biliares, colesterol (lipoproteína X, que explica la hipercolesterolemia sin mayor riesgo cardiovascular) y mediadores del **prurito** (autotaxina y ácido lisofosfatídico, IL-31). La hipertensión portal precoz es **presinusoidal** por la inflamación y fibrosis del espacio porta.
 - Diagnóstico **sin biopsia** con FA > 1,5 × LSN y AMA positiva. Biopsia si la AMA es negativa o se sospecha sobreposición con HAI.
 - **AMA positiva con FA normal**: no es CBP, pero un porcentaje la desarrolla; control anual de FA.
 - Hipercolesterolemia con HDL alto: no aumenta claramente el riesgo cardiovascular.
@@ -355,9 +386,10 @@ Clínica: Asintomática con FA alta en la mayoría; colangitis bacteriana, pruri
 Imagen: Colangiorresonancia con estenosis cortas y anulares alternadas con dilataciones («en cuentas de rosario», beaded) y «árbol podado» (pruned tree).
 Patología: **Fibrosis periductal concéntrica «en capas de cebolla»** (onion-skin) y lesión fibro-obliterativa (cicatriz donde había un conducto). Se ve en una minoría de biopsias porque la lesión es parcheada.
 Laboratorio: p-ANCA atípicos en ~80 % (no específicos). **Medir siempre IgG4** (elevada en ~10 %): excluir colangitis por IgG4.
+Fisiopatología: La CEP nace en el **eje intestino-hígado**: linfocitos activados en la mucosa colónica de la EII migran al hígado porque el endotelio portal expresa **MAdCAM-1 y CCL25**, y la disbiosis aporta estímulo bacteriano. El colangiocito reactivo activa a los miofibroblastos periductales y se forma la fibrosis **en capas de cebolla**, que oblitera el conducto y deja estenosis alternadas con dilataciones. La inflamación crónica del epitelio biliar lleva a displasia y **colangiocarcinoma**, y el mismo terreno explica el riesgo de cáncer de vesícula y colorrectal.
 - **CEP de conducto pequeño**: colangiografía normal con biopsia compatible; mejor pronóstico, ~25 % progresa a conducto grande.
 - **Colangiocarcinoma**: riesgo de por vida 10–20 %, y un tercio a la mitad se diagnostica en el **primer año** desde el diagnóstico de CEP. Estenosis dominante: cepillado con citología y FISH, o colangioscopía.
-- **Pólipo vesicular > 8 mm**: colecistectomía (riesgo de adenocarcinoma).
+- **Pólipo vesicular ≥ 8 mm**: colecistectomía (riesgo de adenocarcinoma; EASL 2022 y AASLD 2023).
 - **Colangitis esclerosante secundaria** (los imitadores): IgG4, isquémica (trasplante, quimioterapia intraarterial, paciente crítico), coledocolitiasis recurrente, colangiopatía del VIH (Cryptosporidium, CMV), mastocitosis e histiocitosis.
 
 @ Enfermedad relacionada con IgG4 :: Colangitis por IgG4
@@ -365,6 +397,7 @@ Definición: Enfermedad fibroinflamatoria sistémica; hombres > 60 años.
 Clínica: **Pancreatitis autoinmune tipo 1** (páncreas «en salchicha» con halo hipodenso capsular), colangitis (estenosis **largas, distales o hiliares**), sialoadenitis (tumor de Küttner), dacrioadenitis (Mikulicz), fibrosis retroperitoneal, aortitis y nefritis tubulointersticial.
 Patología: Infiltrado linfoplasmocitario denso, **fibrosis estoriforme** (en remolino, «rueda de carreta»), **flebitis obliterante** y > 10 células IgG4+ por campo de gran aumento con relación IgG4/IgG > 40 %.
 Laboratorio: IgG4 sérica > 135 mg/dL (> 2 × LSN, más específica; > 4 × muy sugerente); normal en ~20 %.
+Fisiopatología: Plasmablastos oligoclonales y linfocitos **T CD4 citotóxicos** en un ambiente Th2 y regulador (**IL-4, IL-10, IL-13**) inducen el cambio de clase a IgG4 y, vía **TGF-β**, la fibrosis estoriforme y la flebitis obliterante. La IgG4 es un marcador y no la causa (no fija complemento e intercambia sus brazos Fab), por eso puede ser normal. La respuesta rápida a corticoides y al **rituximab** refleja que la lesión es inflamatoria y dependiente de linfocitos B, mientras no predomine la fibrosis.
 - **Respuesta a corticoides en 2–4 semanas** (prednisona 30–40 mg/día) apoya el diagnóstico; recaída en 30–50 % (rituximab o azatioprina).
 - Criterios HISORt: histología, imagen, serología, otros órganos y respuesta al tratamiento.
 - A diferencia de la CEP, no aumenta el riesgo de colangiocarcinoma y no se asocia a EII.
@@ -376,6 +409,7 @@ Clínica: **«Diabetes bronceada»** (hiperpigmentación grisácea + diabetes), 
 Patología: Hierro en **hepatocitos periportales (zona 1)** con gradiente decreciente hacia la zona 3 (**azul de Prusia o Perls**). En la sobrecarga secundaria (transfusiones) el hierro está en las **células de Kupffer** (reticuloendotelial).
 Laboratorio: **Saturación de transferrina**, el marcador más precoz: corte de tamizaje **≥ 45 %** (AASLD 2011, ACG 2019); EASL 2022 usa **> 45 % en mujeres y > 50 % en hombres**. Confirmar con una segunda muestra. Ferritina > 300 µg/L (hombre) o > 200 (mujer) documenta la sobrecarga. **Ferritina > 1.000 µg/L** con transaminasas elevadas o plaquetas bajas: riesgo de cirrosis, evaluar fibrosis.
 Imagen: RM con secuencias T2* cuantifica el hierro hepático y cardíaco.
+Fisiopatología: La mutación C282Y impide que HFE llegue a la membrana del hepatocito y se apaga la vía BMP-SMAD: la **hepcidina** queda baja, la **ferroportina** no se degrada y el duodeno y los macrófagos exportan hierro sin freno. Sube primero la saturación de transferrina y luego aparece **hierro no unido a transferrina**, que se deposita en hepatocitos de zona 1, células β, miocardio y gonadotropos y daña por estrés oxidativo; la flebotomía extrae hierro como hemoglobina y moviliza los depósitos.
 - **Infecciones por gérmenes sideróforos**: **Vibrio vulnificus** (mariscos crudos), **Yersinia enterocolitica** y Listeria.
 - Flebotomías de 500 mL semanales hasta ferritina 50–100 µg/L, luego de mantención. Evitar suplementos de vitamina C y de hierro.
 - HCC solo en cirrosis, pero el riesgo persiste aunque se remueva el hierro.
@@ -387,6 +421,7 @@ Examen físico: **Anillos de Kayser-Fleischer** (depósito en la membrana de Des
 Patología: Esteatosis (macro y microvesicular), **núcleos glucogenados**, hepatitis crónica con cuerpos de Mallory-Denk y cirrosis macronodular. La tinción de cobre (rodanina, orceína) es poco sensible por su distribución irregular: vale la **cuantificación** (> 250 µg/g de tejido seco).
 Imagen: RM cerebral con el signo de la **«cara de panda gigante»** en el mesencéfalo e hiperintensidades en ganglios basales.
 Laboratorio: Ceruloplasmina < 20 mg/dL (muy sugerente < 10); cobre urinario de 24 h > 100 µg (> 40 sugiere); cobre libre sérico alto; **cobre intercambiable relativo (REC) > 18,5 %**.
+Fisiopatología: Sin **ATP7B** el cobre no se incorpora a la apoceruloplasmina (que se degrada: **ceruloplasmina baja**) ni se excreta por la bilis; se acumula en el hepatocito y daña mitocondrias. La necrosis hepatocitaria libera **cobre libre**, que oxida la membrana eritrocitaria (hemólisis Coombs negativa), sube el cobre urinario y se deposita en ganglios basales y membrana de Descemet. Los quelantes aumentan la cupriuria; el zinc induce **metalotioneína** en el enterocito y bloquea la absorción.
 - **FHA por Wilson**: FA/bilirrubina < 4, AST/ALT > 2,2 y **hemólisis Coombs negativa** (el cobre libre lisa eritrocitos); no responde a quelantes: trasplante.
 - **D-penicilamina**: empeoramiento neurológico paradójico (10–50 %), nefrotoxicidad, síndrome lúpico. Zinc: induce metalotioneína intestinal (mantención y presintomáticos).
 - Estudiar a los hermanos (25 % de riesgo). El trasplante cura el defecto hepático.
@@ -396,12 +431,14 @@ Definición: Mutación de **SERPINA1**; el alelo **Z** (PiZZ) causa enfermedad h
 Clínica: Colestasis neonatal, hepatitis crónica o cirrosis en adultos; **enfisema panacinar de predominio basal** en jóvenes fumadores; paniculitis necrotizante y vasculitis con c-ANCA (PR3).
 Patología: **Glóbulos PAS positivos resistentes a diastasa (PAS-D)** en hepatocitos **periportales**: polímeros Z retenidos; inmunohistoquímica para A1AT.
 Laboratorio: Nivel sérico bajo (< 11 µmol/L, ~50 mg/dL) y fenotipo o genotipo; es reactante de fase aguda (puede salir falsamente normal en inflamación). El proteinograma muestra ausencia de la banda α1.
+Fisiopatología: La proteína Z (Glu342Lys) se pliega mal y forma **polímeros en el retículo endoplásmico** del hepatocito (glóbulos PAS-D): estrés de retículo, apoptosis y fibrosis (ganancia de función tóxica). El nivel sérico bajo deja sin inhibir a la **elastasa neutrofílica**, que destruye los tabiques alveolares (pérdida de función). Por eso la terapia de aumento protege solo el pulmón y el ARN de interferencia (fazirsirán) apunta al hígado.
 - **PiMZ** (heterocigoto) es modificador: empeora la fibrosis en MASLD y alcohol.
 - La terapia de aumento EV solo protege el pulmón; fazirsiran (RNA de interferencia) reduce la proteína Z hepática en ensayos.
 
 @ Porfirias hepáticas :: Porfirias
 Clínica: **Aguda intermitente**: mujer joven con dolor abdominal intenso sin peritonismo, taquicardia, hipertensión, hiponatremia, neuropatía motora y orina que se oscurece con la luz. **Cutánea tarda**: ampollas y fragilidad en el dorso de las manos, hipertricosis.
 Laboratorio: Porfobilinógeno urinario en muestra aislada durante la crisis (aguda); uroporfirinas urinarias con fluorescencia rosada (cutánea tarda).
+Fisiopatología: La **ALAS1** es el paso limitante de la síntesis hepática del hemo y se induce con fármacos inductores de CYP, alcohol, ayuno y progesterona; con un bloqueo distal (HMBS) se acumulan **ALA y porfobilinógeno**, neurotóxicos (dolor visceral, disautonomía, neuropatía, SIADH). Hemina, glucosa y givosirán reprimen ALAS1. En la cutánea tarda el hierro, el VHC y el alcohol inhiben la **UROD** hepática; las uroporfirinas absorben luz en la piel y generan especies reactivas de oxígeno (ampollas).
 - La cutánea tarda se asocia a **VHC**, alcohol, hierro (HFE) y estrógenos; se trata con flebotomías o hidroxicloroquina en dosis baja y remite al curar el VHC.
 - Crisis aguda: hemina EV; givosirán (RNA de interferencia contra ALAS1) con ≥ 4 crisis al año; HCC con vigilancia desde los 50 años.
 - Protoporfiria eritropoyética: fotosensibilidad dolorosa sin ampollas, cálculos biliares y hepatopatía colestásica.
@@ -410,6 +447,7 @@ Laboratorio: Porfobilinógeno urinario en muestra aislada durante la crisis (agu
 @ Definición y clasificación :: DILI: criterios y fenotipos
 Definición: Caso de DILI: **ALT ≥ 5 × LSN**, o **FA ≥ 2 × LSN** (con GGT alta y sin causa ósea), o **ALT ≥ 3 × LSN con bilirrubina > 2 × LSN**. Intrínseca (dosis dependiente, predecible: paracetamol), idiosincrática (impredecible) e indirecta (el fármaco desencadena otra enfermedad: HAI por anti-TNF, reactivación de VHB, empeoramiento de MASLD con corticoides).
 Patología: Pistas en la biopsia: **eosinófilos y granulomas** sugieren DILI; necrosis en zona 3 (paracetamol: el metabolito NAPQI se forma por CYP2E1 en la zona centrolobulillar); colestasis «blanda» sin inflamación (anabólicos, estrógenos).
+Fisiopatología: El DILI idiosincrático sigue un modelo de varios golpes: un metabolito reactivo forma **haptenos** con proteínas del hepatocito y genera estrés y señales de peligro; en un huésped con el **HLA** que presenta ese neoantígeno se activan linfocitos T citotóxicos. La mayoría de los expuestos se **adapta** (alza transitoria de ALT) y pocos progresan. El patrón colestásico surge cuando el fármaco inhibe la bomba canalicular **BSEP** o daña al colangiocito; el directo depende de la dosis y el indirecto de lo que el fármaco cambia en el huésped.
 - **Amoxicilina-clavulánico**, la primera causa de DILI idiosincrática: colestásica o mixta, en hombres > 55 años; puede aparecer **hasta 4–6 semanas después de suspenderla**; HLA-DRB1*15:01.
 - Fenotipos por fármaco: granulomatoso (alopurinol, sulfas, carbamazepina, BCG); HAI-like (nitrofurantoína, minociclina); síndrome de obstrucción sinusoidal (oxaliplatino, busulfán, pirrolizidinas); hiperplasia nodular regenerativa (tioguanina, azatioprina, oxaliplatino); **peliosis** (anabólicos, azatioprina); **adenomas** (anticonceptivos, anabólicos); ductopenia (amoxicilina-clavulánico, carbamazepina); microvesicular (valproato, tetraciclinas EV); amiodarona: fosfolipidosis con cuerpos de Mallory (seudoalcohólica).
 - **DRESS** (fiebre, exantema, eosinofilia, compromiso de órganos, 2–8 semanas de latencia): anticonvulsivantes aromáticos, alopurinol (HLA-B*58:01), sulfas.
@@ -420,6 +458,7 @@ Patología: Pistas en la biopsia: **eosinófilos y granulomas** sugieren DILI; n
 Patología: **Esteatosis macrovesicular o esteatohepatitis por fármacos** (la pregunta «¿qué fármacos dan hígado graso?»): **amiodarona** (esteatohepatitis seudoalcohólica con cuerpos de Mallory-Denk y fosfolipidosis; vida media de semanas, el daño persiste meses tras suspender), **tamoxifeno** (esteatosis en hasta un tercio de las mujeres tratadas, sobre todo con obesidad; MASH y cirrosis ocasional), **metotrexato** (esteatosis y fibrosis; riesgo mayor con MASLD, alcohol y DM2), **corticoides**, **irinotecán y 5-fluorouracilo** (esteatohepatitis asociada a quimioterapia, CASH), antipsicóticos atípicos y antirretrovirales antiguos.
 Patología: **Esteatosis microvesicular** (toxicidad mitocondrial, grave): **valproato**, **tetraciclinas EV**, **aspirina** en niños (Reye), análogos de nucleósidos antiguos (zidovudina, didanosina, estavudina), amiodarona EV en dosis altas y cocaína.
 Patología: **HAI-like** (la pregunta «¿qué fármacos dan hepatitis autoinmune?»): **nitrofurantoína** (latencia de meses a años, mujer mayor con ITU recurrente) y **minociclina** (joven con acné, latencia > 1 año): ~90 % de los casos. Además metildopa, hidralazina, estatinas, **anti-TNF** (infliximab > adalimumab, tras 3–5 infusiones), interferón, diclofenaco e imatinib.
+Fisiopatología: La **esteatosis microvesicular** refleja falla de la β-oxidación mitocondrial (valproato, tetraciclinas EV, aspirina en Reye, nucleósidos que inhiben la DNA polimerasa γ): el ácido graso no oxidado se reesterifica en gotas pequeñas y se asocia a acidosis láctica, hipoglicemia y falla hepática. La **macrovesicular** y la esteatohepatitis reflejan aumento de la lipogénesis o menor exportación de VLDL (corticoides, tamoxifeno, metotrexato); la amiodarona, anfifílica catiónica, se acumula en lisosomas (**fosfolipidosis**) e inhibe la cadena respiratoria. El fenotipo HAI-like nace de neoantígenos que rompen la tolerancia.
 - La **nitrofurantoína no es causa de esteatosis**: su fenotipo es HAI-like, hepatitis crónica o neumonitis. Si en la comisión la ponen en la lista de hígado graso, aclararlo.
 - Nomenclatura 2023: la esteatosis por fármacos es «enfermedad hepática esteatósica de etiología específica», no MASLD; puede coexistir con MASLD si hay criterios cardiometabólicos (el tamoxifeno y los corticoides también agravan la MASLD previa).
 - HAI-like frente a HAI idiopática: ambas con ANA, IgG alta e interfase; la DILI responde a corticoides y **no recae al retirarlos** (suspender a los 3–6 meses y vigilar); la recaída obliga a rotular HAI y mantener la inmunosupresión.
@@ -428,6 +467,7 @@ Patología: **HAI-like** (la pregunta «¿qué fármacos dan hepatitis autoinmun
 @ Situaciones frecuentes :: Paracetamol e isoniazida
 Definición: **Paracetamol**: dosis tóxica aguda > 150 mg/kg o > 7,5–10 g; umbral menor con alcohol crónico, ayuno o desnutrición (glutatión bajo).
 Laboratorio: **Nomograma de Rumack-Matthew** desde las 4 h: solo para ingesta única aguda con hora conocida (línea de tratamiento de 150 µg/mL a las 4 h). ALT de miles con bilirrubina baja al inicio.
+Fisiopatología: Una fracción del paracetamol se oxida por **CYP2E1** a **NAPQI**, que se neutraliza con glutatión; en sobredosis, o con glutatión bajo (alcohol crónico, ayuno) y CYP2E1 inducido, NAPQI se une a proteínas mitocondriales y causa necrosis de la **zona 3**. La N-acetilcisteína repone glutatión. La isoniazida se acetila por **NAT2** a acetilhidrazina y luego a hidrazina tóxica; la rifampicina induce la vía que genera los metabolitos tóxicos, por eso la combinación es más hepatotóxica.
 - La N-acetilcisteína repone glutatión y es eficaz en cualquier momento, máximo beneficio en las primeras 8 h.
 - **Isoniazida**: hepatocelular, el riesgo sube con la edad, el alcohol y la combinación con rifampicina; suspender con ALT > 5 × LSN, o > 3 × con síntomas o ictericia.
 
@@ -435,11 +475,13 @@ Laboratorio: **Nomograma de Rumack-Matthew** desde las 4 h: solo para ingesta ú
 Definición: Hepatitis inmunomediada por anti-PD-1, anti-PD-L1 y sobre todo **anti-CTLA-4** (ipilimumab) y combinaciones; aparece a las **6–14 semanas** del inicio.
 Patología: Hepatitis lobulillar con infiltrado de linfocitos T CD8, poca célula plasmática; **granulomas en anillo de fibrina** (fibrin-ring) con ipilimumab. Puede ser colangítica (conductos).
 Laboratorio: IgG y autoanticuerpos habitualmente normales (a diferencia de la HAI).
+Fisiopatología: El hígado mantiene la tolerancia expresando **PD-L1** y presentando antígenos con poca coestimulación. El bloqueo de PD-1/PD-L1 reactiva linfocitos T efectores en el tejido y el de **CTLA-4** amplía la activación ganglionar de nuevos clones, por eso la combinación es más tóxica. Resulta una hepatitis por **linfocitos T CD8**, sin plasmocitos ni autoanticuerpos, que responde a corticoides; el micofenolato inhibe la proliferación linfocitaria sin la hepatotoxicidad del infliximab.
 - Grado 3–4: prednisona 1–2 mg/kg/día; refractaria: **micofenolato** (evitar infliximab por su hepatotoxicidad).
 - Se puede reintroducir la inmunoterapia en grados 1–2 resueltos, con monitoreo.
 
 # b13_embarazo.html
 @ Cambios fisiológicos :: Embarazo: lo normal
+Fisiopatología: La **FA placentaria** (isoenzima termoestable) eleva la FA con GGT normal; la expansión del volumen plasmático diluye la albúmina; los **estrógenos** aumentan la síntesis hepática de ceruloplasmina, fibrinógeno, factores y lípidos, y producen arañas vasculares y eritema palmar por vasodilatación. Las transaminasas, la bilirrubina y los ácidos biliares no dependen de esos mecanismos: si se alteran, hay daño o colestasis.
 - **Normales**: FA alta 2–4 veces (placentaria), albúmina baja (dilución), colesterol y triglicéridos altos, ceruloplasmina alta (estrógenos), **arañas vasculares y eritema palmar** (hasta 60 %).
 - **Nunca normales**: transaminasas, bilirrubina, GGT, ácidos biliares e INR alterados.
 - El trimestre orienta: hiperémesis en el primero; CIE en el segundo y tercero; preeclampsia, HELLP e hígado graso agudo en el tercero.
@@ -453,7 +495,7 @@ Fisiopatología: **Riesgo fetal** por paso transplacentario de ácidos biliares:
 - **Riesgo materno**: el prurito (insomnio, calidad de vida) y asociaciones obstétricas: **preeclampsia** y **diabetes gestacional** (~2–3 veces). A largo plazo, más colelitiasis, colangitis, hepatitis C, CBP y cirrosis: control de pruebas hepáticas posparto. Déficit de vitamina K solo con esteatorrea o colestasis prolongada.
 - **Recurrencia**: **45–90 %** en embarazos siguientes, a menudo más precoz; también con anticonceptivos combinados (preferir progestágeno solo o DIU).
 - **Chile**: históricamente una de las prevalencias más altas del mundo (hasta ~15 % en los años setenta y más en mujeres mapuche), hoy bastante menor. Norma chilena de CIE 2025.
-- **Conducta**: AUDC 10–15 mg/kg/día (prurito y bioquímica; PITCHES sin beneficio perinatal compuesto); parto a las 38–39 semanas si < 100 µmol/L, a las **35–36 semanas si ≥ 100**. Control de ácidos biliares y pruebas hepáticas a las **4–6 semanas posparto**.
+- **Conducta**: AUDC 10–20 mg/kg/día (prurito y bioquímica; PITCHES sin beneficio perinatal compuesto); parto a término (hasta las 40 semanas) si < 40 µmol/L, a las 38–39 semanas si 40–99 y a las **35–36 semanas si ≥ 100**. Control de ácidos biliares y pruebas hepáticas a las **4–6 semanas posparto**.
 - Genética: ABCB4 (MDR3) y ABCB11 (BSEP). Asociación con colelitiasis y hepatitis C.
 - Se resuelve en semanas tras el parto; si persiste, buscar CBP o mutación de ABCB4.
 
@@ -461,6 +503,7 @@ Fisiopatología: **Riesgo fetal** por paso transplacentario de ácidos biliares:
 Definición: Hemólisis, enzimas hepáticas elevadas y plaquetas bajas; criterios de Tennessee: plaquetas ≤ 100.000, AST ≥ 70 U/L y LDH ≥ 600 U/L.
 Patología: **Hemorragia periportal (zona 1)** y depósito de **fibrina en los sinusoides**: microangiopatía, a diferencia de la esteatosis microvesicular del hígado graso agudo.
 Clínica: Dolor epigástrico o en el hipocondrio derecho, náuseas; hasta 15 % sin hipertensión ni proteinuria. **Hematoma subcapsular y rotura**: dolor en el hombro derecho y shock.
+Fisiopatología: La placenta mal implantada e isquémica libera **sFlt-1** y **endoglina soluble**, que secuestran VEGF y factor de crecimiento placentario: disfunción endotelial, vasoespasmo y activación plaquetaria. En el hígado se deposita **fibrina en los sinusoides periportales**, con isquemia, necrosis y hemorragia de zona 1 que distiende la cápsula de Glisson (dolor) y puede formar un hematoma subcapsular; la hemólisis es microangiopática (esquistocitos) y las plaquetas se consumen.
 - Puede aparecer o empeorar en el **posparto** (hasta 30 %).
 - Rotura hepática: embolización o cirugía; el trasplante es excepcional.
 
@@ -468,10 +511,12 @@ Clínica: Dolor epigástrico o en el hipocondrio derecho, náuseas; hasta 15 % s
 Clínica: Tercer trimestre; primigestas, gestación gemelar y **feto masculino**. Náuseas, vómitos, dolor abdominal, polidipsia (diabetes insípida transitoria), encefalopatía e hipoglicemia.
 Patología: **Esteatosis microvesicular** panlobulillar o de zona 3, **respetando la zona periportal**. La biopsia rara vez se hace (coagulopatía).
 Laboratorio: Hipoglicemia, ácido úrico alto, hiperamonemia, coagulopatía y falla renal; criterios de Swansea (≥ 6).
+Fisiopatología: El feto con déficit de **LCHAD** (subunidad α de la proteína trifuncional mitocondrial) no oxida ácidos grasos de cadena larga; sus metabolitos llegan a la madre heterocigota, de capacidad oxidativa reducida y con más lipólisis al final del embarazo. Las mitocondrias hepáticas se saturan: **esteatosis microvesicular** y falla de la gluconeogénesis (**hipoglicemia**), de la síntesis de factores y antitrombina (coagulopatía) y del ciclo de la urea (hiperamonemia). La diabetes insípida transitoria se debe a menor depuración hepática de la vasopresinasa placentaria.
 - **Déficit fetal de LCHAD** (mutación G1528C; la madre es heterocigota): estudiar al recién nacido (hipoglicemia, miocardiopatía).
 - Tratamiento: interrupción del embarazo y soporte; diferenciarlo del HELLP por la hipoglicemia y la falla hepática.
 
 @ Hepatopatías coincidentes :: Hepatopatías coincidentes con el embarazo
+Fisiopatología: El embarazo desplaza la inmunidad hacia un perfil Th2 y reduce la respuesta celular, lo que favorece la diseminación visceral del **virus herpes simple** y la mayor gravedad del **VHE genotipo 1** (con la carga hormonal y viral placentaria como cofactores). Los estrógenos aumentan factores procoagulantes y reducen la proteína S (estado **protrombótico**: Budd-Chiari), y la progesterona disminuye la motilidad vesicular mientras los estrógenos saturan la bilis de colesterol (litiasis).
 - **Hepatitis por herpes simple**: fiebre, transaminasas de miles **sin ictericia**, leucopenia; vesículas en solo la mitad. **Aciclovir empírico** ante la sospecha.
 - **VHE genotipo 1**: falla hepática con mortalidad de 20–25 % en el tercer trimestre.
 - **Budd-Chiari**: el embarazo y el puerperio son estados protrombóticos.
@@ -479,9 +524,10 @@ Laboratorio: Hipoglicemia, ácido úrico alto, hiperamonemia, coagulopatía y fa
 
 # b14_lesiones_hcc.html
 @ Hepatocarcinoma :: Hepatocarcinoma
-Definición: Tumor primario hepático más frecuente; > 80 % sobre cirrosis. Diagnóstico **sin biopsia** solo en cirrosis o VHB (LI-RADS 5: realce arterial no periférico más lavado no periférico, cápsula o crecimiento, ≥ 10 mm).
+Definición: Tumor primario hepático más frecuente; > 80 % sobre cirrosis. Diagnóstico **sin biopsia** solo en cirrosis o VHB (LI-RADS 5: realce arterial no periférico de 10–19 mm con lavado no periférico o crecimiento umbral, o ≥ 20 mm con lavado, cápsula o crecimiento).
 Patología: Trabéculas engrosadas (> 3 células), pérdida de la trama de reticulina, **arterias no pareadas** y bilis en las células tumorales. Carcinoma precoz frente a nódulo displásico: **glipicano-3, HSP70 y glutamina sintetasa** (2 de 3 positivos = HCC).
 Clínica: Paraneoplásicos: **hipoglicemia** (IGF-2), **eritrocitosis** (eritropoyetina), hipercalcemia (PTHrP), hipercolesterolemia y diarrea.
+Fisiopatología: La inflamación y regeneración crónicas de la cirrosis acortan telómeros y acumulan mutaciones (**TERT**, luego **CTNNB1** y **TP53**) en la secuencia nódulo displásico → HCC; el VHB puede hacerlo sin cirrosis por integración de su DNA y la proteína HBx. En esa secuencia se pierden las tríadas portales y aparecen **arterias no pareadas**: el tumor realza en fase arterial y se «lava» en la portal, base del diagnóstico sin biopsia y de la TACE. La neoangiogénesis por **VEGF** y el microambiente inmunosupresor (PD-L1) son los blancos de la terapia sistémica.
 - **Fibrolamelar**: adolescentes y adultos jóvenes sin cirrosis, láminas de fibrosis lamelar, cicatriz central, AFP normal; fusión DNAJB1-PRKACA.
 - AFP > 400 ng/mL en cirrótico con nódulo es muy sugerente; PIVKA-II (DCP) y el modelo GALAD mejoran la detección.
 - Vigilancia: ecografía cada 6 meses ± AFP en cirrosis y en VHB de riesgo; un trombo portal que realza es tumoral.
@@ -489,7 +535,8 @@ Clínica: Paraneoplásicos: **hipoglicemia** (IGF-2), **eritrocitosis** (eritrop
 @ Colangiocarcinoma :: Colangiocarcinoma y cáncer de vesícula
 Definición: Intrahepático, **perihiliar** (tumor de Klatskin; el más frecuente; clasificación de Bismuth-Corlette I–IV) y distal.
 Patología: Adenocarcinoma con **estroma desmoplásico** abundante; CK7 y CK19 positivas, CK20 negativa. Mutaciones accionables en el intrahepático: **fusiones de FGFR2** (pemigatinib, futibatinib) e **IDH1** (ivosidenib).
-Laboratorio: CA 19-9 sube también en colestasis y colangitis; el ~10 % **Lewis negativo** no lo produce.
+Laboratorio: CA 19-9 sube también en colestasis y colangitis; el ~5–10 % **Lewis negativo** no lo produce.
+Fisiopatología: La inflamación biliar crónica (CEP, hepatolitiasis, trematodos, quistes de colédoco con reflujo pancreático) expone al colangiocito a **IL-6** y ácidos biliares, con proliferación sostenida y mutaciones (KRAS, TP53). El **estroma desmoplásico** explica la baja celularidad del cepillado y la quimiorresistencia. El intrahepático concentra **fusiones de FGFR2** y mutaciones de **IDH1** (oncometabolito 2-hidroxiglutarato), dianas terapéuticas. En la vesícula, la litiasis crónica produce la secuencia inflamación → metaplasia → displasia → carcinoma.
 - Factores de riesgo: CEP, quistes de colédoco (Todani), hepatolitiasis, parásitos (Clonorchis, Opisthorchis), VHB, VHC y MASLD.
 - Perihiliar irresecable < 3 cm sin metástasis: trasplante tras quimiorradioterapia (protocolo Mayo).
 - **Cáncer de vesícula**: Chile tiene una de las incidencias más altas del mundo (mujeres, ascendencia mapuche, colelitiasis); el GES cubre la colecistectomía preventiva entre los 35 y 49 años. Vesícula en porcelana y pólipos > 10 mm (> 8 mm en CEP): colecistectomía.
@@ -498,6 +545,7 @@ Laboratorio: CA 19-9 sube también en colestasis y colangitis; el ~10 % **Lewis 
 @ Colecistitis aguda (Tokio 2018) :: Vesícula y vía biliar: semiología
 Examen físico: **Signo de Murphy** (detención de la inspiración al palpar el hipocondrio derecho). **Signo de Courvoisier-Terrier**: vesícula palpable no dolorosa con ictericia → neoplasia periampular o de páncreas (la vesícula litiásica es fibrótica y no se distiende). Signo de Boas: hiperestesia bajo la escápula derecha.
 Patología: **Colesterolosis** (macrófagos cargados de colesterol en la mucosa: vesícula «en fresa», seudopólipos) y **adenomiomatosis** (senos de Rokitansky-Aschoff: artefacto en cola de cometa en la ecografía y «collar de perlas» en la RM); ninguna es premaligna.
+Fisiopatología: El **signo de Murphy** aparece cuando la vesícula inflamada desciende con la inspiración y contacta el peritoneo parietal bajo la mano (dolor somático). En **Courvoisier-Terrier** la obstrucción maligna distal y progresiva distiende una vesícula sana y complaciente; la litiasis crónica fibrosa la pared y la vesícula no se distiende. La **ceftriaxona** se excreta en la bilis y precipita como sal cálcica; ayuno, nutrición parenteral y octreotide quitan el estímulo de la **colecistoquinina** y causan estasis (barro).
 - Ictericia en una colecistitis sin coledocolitiasis: síndrome de Mirizzi o colangitis por compresión.
 - **Barro biliar**: ceftriaxona, nutrición parenteral, ayuno prolongado, embarazo y octreotide.
 - Fiebre, ictericia y dolor (Charcot) es colangitis hasta demostrar lo contrario; agregar shock y confusión (Reynolds) = grado III.
@@ -507,6 +555,7 @@ Patología: **Colesterolosis** (macrófagos cargados de colesterol en la mucosa:
 @ Tumores sólidos benignos :: Hemangioma
 Definición: El tumor hepático benigno más frecuente; malformación vascular, más en mujeres.
 Imagen: Ecografía hiperecogénica homogénea; TC o RM con **realce periférico nodular discontinuo y llenado centrípeto**; muy hiperintenso en T2 («en bombilla», light bulb).
+Fisiopatología: Malformación de espacios vasculares cavernosos revestidos de endotelio, con **flujo lento**: el contraste entra por la periferia en glóbulos y rellena de forma **centrípeta**, y la sangre estancada (mucha agua libre) explica la hiperintensidad en T2. En los gigantes, la estasis activa plaquetas y consume fibrinógeno dentro de la lesión (**Kasabach-Merritt**).
 - No se biopsia ni se sigue si es típico; no contraindica el embarazo ni los anticonceptivos.
 - **Síndrome de Kasabach-Merritt**: coagulopatía de consumo y trombocitopenia en hemangiomas gigantes (> 10 cm).
 
@@ -514,18 +563,21 @@ Imagen: Ecografía hiperecogénica homogénea; TC o RM con **realce periférico 
 Definición: Hiperplasia policlonal reactiva a una malformación arterial; mujeres de 20–50 años; sin riesgo de malignización ni de sangrado.
 Imagen: **Cicatriz central** (hiperintensa en T2, realce tardío) y arteria central con patrón **«en rueda de carro»** (spoke-wheel) en Doppler o CEUS. **Iso o hiperintensa en fase hepatobiliar** con gadoxetato (hepatocitos funcionantes), a diferencia del adenoma (hipointenso).
 Patología: Nódulos de hepatocitos separados por septos fibrosos con vasos distróficos y proliferación ductular; tinción de **glutamina sintetasa «en mapa»** (map-like), diagnóstica.
+Fisiopatología: Respuesta hiperplásica **policlonal** de hepatocitos normales al hiperflujo de una **arteria distrófica** que queda en la cicatriz central; por eso se asocia a otras alteraciones vasculares (Budd-Chiari, telangiectasia hemorrágica hereditaria, PSVD). Sus hepatocitos conservan **OATP1B3** y drenan mal la bilis (conductos anómalos), de ahí que capten y retengan el gadoxetato en fase hepatobiliar.
 - No requiere suspender anticonceptivos ni seguimiento si es típica.
 - El fibrolamelar también tiene cicatriz central: sospechar en joven con lesión grande y calcificada.
 
 @ Tumores sólidos benignos :: Adenoma hepatocelular
 Definición: Proliferación monoclonal benigna; mujeres con anticonceptivos, anabólicos, obesidad y glucogenosis (tipos I y III).
 Patología: Subtipos moleculares: **HNF1A inactivado** (esteatósico; pérdida de LFABP; caída de señal en fase opuesta; bajo riesgo), **inflamatorio** (el más frecuente; SAA y PCR positivas; obesidad y alcohol; «signo del atolón» en T2; sangra), **β-catenina activado** (riesgo de transformación a HCC; hombres y anabólicos; glutamina sintetasa difusa), sonic hedgehog (sangrado) y no clasificado.
-- **Resecar** si mide > 5 cm, en **hombres de cualquier tamaño** o con β-catenina activada.
+Fisiopatología: Neoplasia **monoclonal** sin tractos portales, irrigada por arterias aisladas (base del sangrado). La mutación define el subtipo y el riesgo: **HNF1A** inactivado aumenta la lipogénesis (esteatosis); la activación constitutiva de **IL-6/gp130/JAK-STAT3** da el inflamatorio (SAA, PCR, dilatación sinusoidal); **CTNNB1** activa la β-catenina (glutamina sintetasa difusa, transformación a HCC). Estrógenos y andrógenos estimulan su crecimiento, por eso suspenderlos lo hace regresar.
+- **Resecar** si mide ≥ 5 cm tras 6 meses sin estrógenos, en **hombres de cualquier tamaño** o con β-catenina activada.
 - En la mujer: suspender anticonceptivos, bajar de peso y reevaluar a los 6 meses.
 
 @ Lesiones infecciosas :: Quiste hidatídico y abscesos
 Definición: **Hidatidosis** por Echinococcus granulosus, endémica en Chile (zonas rurales ganaderas).
 Imagen: Clasificación de la OMS (CE1–CE5); **signo del nenúfar** (membrana desprendida flotando), arena hidatídica y vesículas hijas en patrón «en rueda» o roseta; calcificación en el quiste inactivo.
+Fisiopatología: El perro (hospedero definitivo) elimina huevos que el humano ingiere; la oncosfera cruza el intestino, viaja por la **porta** y queda atrapada en el hígado, el primer filtro (~70 % de los quistes). La larva forma una capa germinativa (protoescólices y vesículas hijas) y una laminada, rodeadas por el **periquiste** fibroso del huésped; el líquido es muy antigénico (**anafilaxia**) y fértil (siembra). En el amebiano, los trofozoítos llegan por la porta y lisan hepatocitos por contacto: necrosis licuefactiva estéril, sin pus verdadero.
 - Punción con riesgo de **anafilaxia** y siembra: albendazol antes y PAIR o cirugía según el estadio; la rotura a la vía biliar causa colangitis e ictericia.
 - **Absceso piógeno**: Klebsiella pneumoniae hipervirulenta (diabéticos; endoftalmitis y metástasis sépticas); buscar cáncer de colon si hay Streptococcus gallolyticus o Klebsiella sin causa.
 - **Absceso amebiano**: único, lóbulo derecho, hombre joven, contenido en **«pasta de anchoas»**; serología y metronidazol, rara vez drenaje.
@@ -533,6 +585,7 @@ Imagen: Clasificación de la OMS (CE1–CE5); **signo del nenúfar** (membrana d
 @ Lesiones quísticas :: Lesiones quísticas y Caroli
 Definición: Quiste simple: anecoico, sin septos ni nódulos, se da de alta. Neoplasia quística mucinosa: mujer, septos gruesos y nódulos, estroma ovárico; se reseca. Caroli: dilatación sacular congénita de los conductos intrahepáticos (Todani V).
 Imagen: **Signo del punto central** (rama portal rodeada por el conducto dilatado) en Caroli; «cielo estrellado» de pequeños quistes en los hamartomas biliares (von Meyenburg).
+Fisiopatología: El quiste simple y la poliquística derivan de conductos biliares aberrantes que perdieron conexión con el árbol biliar; hamartomas, fibrosis hepática congénita y Caroli son formas de **malformación de la placa ductal** según el calibre del conducto (pequeño o grande). En la poliquística, el defecto de las policistinas baja el calcio intracelular y sube el **AMPc** del colangiocito, que prolifera y secreta: los **análogos de somatostatina** bajan el AMPc y los estrógenos estimulan el crecimiento. En Caroli la bilis estancada se infecta y precipita cálculos.
 - **Síndrome de Caroli** = Caroli + **fibrosis hepática congénita** (hipertensión portal con función conservada), asociado a riñón poliquístico autosómico recesivo (PKHD1); la enfermedad poliquística del adulto (PKD1, PKD2) da quistes sin comunicación biliar.
 - Complicaciones de Caroli: colangitis, hepatolitiasis, abscesos y colangiocarcinoma (~7 %).
 - Enfermedad poliquística: los estrógenos y embarazos la agravan; análogos de somatostatina reducen el volumen hepático.
@@ -540,14 +593,16 @@ Imagen: **Signo del punto central** (rama portal rodeada por el conducto dilatad
 
 # b16_trasplante.html
 @ Cuándo derivar :: Trasplante: indicaciones y contraindicaciones
+Fisiopatología: El beneficio es la diferencia entre la mortalidad en lista y la del procedimiento: con MELD-Na < 15 pesa más el riesgo quirúrgico, y desde 15 el balance se invierte. El MELD-Na resume **excreción** (bilirrubina), **síntesis** (INR), vasoconstricción renal por vasodilatación esplácnica (creatinina) y retención de agua libre por ADH no osmótica (sodio). La **hipertensión portopulmonar** (más endotelina-1, menos prostaciclina y NO, remodelado arterial) deja un ventrículo derecho que no tolera la reperfusión; el **hepatopulmonar** (vasodilatación intrapulmonar por NO) revierte con el injerto.
 - Derivar con **MELD-Na ≥ 15**, primera descompensación mayor, HCC dentro de criterios o falla hepática aguda.
 - **Chile, norma ISP–MINSAL 2026**: MELD-Na 15–40 con prioridad pediátrica a igual puntaje; **HCC de Milán a Metroticket 2.0** (enlistar si ≥ 2 cm, sobrevida específica a 5 años > 70 %, AFP < 500 y sin invasión macrovascular ni extrahepática; 50–69 % = downstaging); encefalopatía: MELD 15 + 1 cada 90 días vía subcomisión; hepatopulmonar con PaO₂ < 70: 20, 25 o 30 puntos + 1 cada 30 días; portopulmonar 20 o 25 + 1 cada 30 días; CBP y CEP pierden el score de Mayo. Cardiológico: FEVI < 40 % contraindica; cardiomiopatía cirrótica con FEVI ≤ 50 % o strain global < 18 %.
 - Puntos de excepción clásicos: HCC, síndrome hepatopulmonar (PaO₂ < 60), hipertensión portopulmonar controlada, polineuropatía amiloidótica familiar, hiperoxaluria primaria, colangitis recurrente en CEP y prurito intratable.
-- Contraindicaciones absolutas: neoplasia extrahepática activa, consumo activo de sustancias sin tratamiento, HPoP con PAPm ≥ 50 mmHg refractaria y falla multiorgánica no recuperable. La falta de soporte psicosocial es una contraindicación relativa de peso.
+- Contraindicaciones absolutas: neoplasia extrahepática activa, consumo activo de sustancias sin tratamiento, HPoP con PAPm > 45 mmHg pese a tratamiento y falla multiorgánica no recuperable. La falta de soporte psicosocial es una contraindicación relativa de peso.
 
 @ Postrasplante :: Rechazo, complicaciones e inmunosupresión
 Patología: **Rechazo agudo celular** (días 5–30): tríada de **infiltrado portal mixto** (linfocitos activados, eosinófilos), **daño de conductos biliares** y **endotelitis** (inflamación subendotelial de vénulas portales y centrales). Se gradúa con el índice de actividad de Banff (RAI: cada componente de 0 a 3, total 0–9).
 Patología: **Rechazo crónico (ductopénico)**: pérdida de conductos en > 50 % de los espacios porta y **arteriopatía obliterativa con células espumosas**.
+Fisiopatología: El rechazo celular es la respuesta de linfocitos T contra el HLA del donante, expresado sobre todo en el **epitelio biliar y el endotelio** (de ahí la tríada de Banff). La activación exige tres señales: receptor T con activación de **calcineurina** → NFAT → IL-2 (bloqueada por tacrolimus y ciclosporina), coestimulación CD28–B7 y la IL-2 sobre CD25 → **mTOR** → proliferación (bloqueada por basiliximab y everolimus); micofenolato y azatioprina privan de purinas a la expansión clonal. El hígado es relativamente **tolerogénico**, por eso el rechazo agudo rara vez pierde el injerto; la vía biliar depende solo de la arteria hepática.
 - **Trombosis de la arteria hepática** precoz: alza brusca de transaminasas, necrosis o colangiopatía isquémica; Doppler diario los primeros días; suele requerir retrasplante.
 - Estenosis biliares **anastomóticas** (técnicas, responden a CPRE) frente a **no anastomóticas** (isquémicas; donante en asistolia, tiempo de isquemia largo).
 - **CMV**: mayor riesgo en donante positivo y receptor negativo (D+/R−): profilaxis con valganciclovir 3–6 meses.
@@ -567,17 +622,20 @@ Fisiopatología: Un vibrador genera una onda de corte (shear wave) de 50 Hz y el
 
 @ GPVH :: Gradiente de presión venosa hepática
 Definición: Presión suprahepática enclavada menos la libre; normal 1–5 mmHg. Refleja la presión sinusoidal.
+Fisiopatología: Con el balón ocluyendo una suprahepática, la columna de sangre estática transmite la presión de los sinusoides; en la cirrosis los sinusoides no la disipan, por eso la presión enclavada ≈ presión portal. Restar la libre elimina la presión intraabdominal. La hipertensión portal suma **resistencia estructural** (fibrosis, nódulos), **dinámica** (déficit de NO, contracción de células estrelladas) e **hiperflujo esplácnico**: los BBNS bajan el flujo (β1 gasto, β2 vasoconstricción esplácnica) y el carvedilol además baja la resistencia (α1).
 - **No mide** la hipertensión presinusoidal (PSVD, trombosis portal, esquistosomiasis: GPVH normal o casi) ni la postsinusoidal hepática (Budd-Chiari: no se puede cateterizar).
 - Respuesta hemodinámica a BBNS: caída ≥ 10 % (aguda, con propranolol EV) o a ≤ 12 mmHg o ≥ 20 % (crónica) predice menos sangrado y descompensación.
 - Umbrales: ≥ 10 HPCS, ≥ 12 sangrado variceal, ≥ 16 mortalidad, ≥ 20 en hemorragia aguda falla de control.
 
 @ Imágenes :: Imágenes: signos de examen
+Fisiopatología: En la carcinogénesis el nódulo pierde las tríadas portales y gana **arterias no pareadas** (VEGF): realza en fase arterial y se vacía cuando el parénquima aún recibe sangre portal (**lavado**). La pérdida de **OATP1B3** es precoz: hipointensidad en fase hepatobiliar antes de la arterialización. Las microburbujas del CEUS son puramente intravasculares, por eso el lavado precoz y marcado delata tejido con poco lecho vascular (colangiocarcinoma, metástasis).
 - **Doppler portal**: flujo hepatópeto normal; velocidad < 15–16 cm/s o flujo **hepatófugo** indican hipertensión portal avanzada (riesgo de trombosis portal y encefalopatía).
 - **Gadoxetato (Primovist)**, fase hepatobiliar a los 20 min: HNF iso o hiperintensa; adenoma y HCC hipointensos.
 - **CEUS**: lavado **precoz (< 60 s) y marcado** orienta a malignidad no HCC (colangiocarcinoma, metástasis; LR-M); el HCC lava tarde y leve.
 - Signo ecográfico más específico de cirrosis: contorno nodular (mejor con transductor de alta frecuencia en la superficie).
 
 @ Endohepatología :: Endohepatología
+Fisiopatología: La EUS-PPG mide directamente la presión portal y la de una suprahepática, por eso capta el componente **presinusoidal** que el GPVH no ve. Las várices gástricas son de alto flujo y suelen drenar por un shunt gastrorrenal: el **coil** actúa como andamio que frena el flujo y retiene el **cianoacrilato**, que polimeriza al contacto con la sangre, de ahí menos embolía sistémica.
 - **EUS-PPG**: punción directa de la vena porta y de una suprahepática o la cava con aguja de 25 G; correlaciona con el GPVH y mide la presión presinusoidal que el GPVH no ve.
 - **EUS-LB** (biopsia hepática por endosonografía): muestras bilaterales, menos dolor; se combina con la EUS-PPG en la misma sesión.
 - Várices gástricas (GOV2, IGV1): **coils más cianoacrilato guiados por EUS** con menos resangrado y embolia que el cianoacrilato solo.

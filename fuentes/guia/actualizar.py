@@ -14,9 +14,10 @@ AQUI = pathlib.Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 cfg = json.loads((AQUI / "bloques.json").read_text(encoding="utf-8"))
 
-css = (AQUI / "estilos.css").read_text(encoding="utf-8") + (AQUI / "extra.css").read_text(encoding="utf-8")
+css = (AQUI / "estilos.css").read_text(encoding="utf-8") + (AQUI / "extra.css").read_text(encoding="utf-8") + (AQUI / "lucho.css").read_text(encoding="utf-8")
 pwa_css = (AQUI / "pwa.css").read_text(encoding="utf-8")
-js = (AQUI / "guia.js").read_text(encoding="utf-8")
+GLOS = json.loads((AQUI / "glosario.json").read_text(encoding="utf-8"))
+js = (AQUI / "guia.js").read_text(encoding="utf-8") + "\nwindow.GLOSARIO=" + json.dumps(GLOS, ensure_ascii=False).replace("</", "<\\/") + ";\n" + (AQUI / "lucho.js").read_text(encoding="utf-8")
 
 
 # ---------- Perlas por patología (perlas.txt) ----------
@@ -93,6 +94,7 @@ for g in cfg["grupos"]:
                 f'de los bloques de cirrosis.</div>\n')
 
 nav.append('  <div class="grp">Cierre</div>')
+nav.append('  <a href="#glosario">Glosario</a>')
 nav.append('  <a href="#fuentes">Fuentes del curso</a>')
 
 hoy = datetime.date.today().isoformat()
@@ -102,7 +104,7 @@ doc = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Dr. Moisés Oropeza">
-<title>Módulo 1 · Guía de estudio Hepatología 2026</title>
+<title>Guía de estudio · Repositorio de Moisés · Hepatología</title>
 <style>
 {css}
 </style>
@@ -114,10 +116,11 @@ doc = f"""<!DOCTYPE html>
 <body>
 <div id="wrap">
 <aside id="nav">
-  <div class="brand"><span>Guía de estudio</span><b>Hepatología 2026</b></div>
+  <div class="brand"><span>Repositorio de Moisés</span><b>Hepatología 2026</b></div>
   <a class="navback" href="./">← Volver al repositorio</a>
   <input id="navsearch" type="search" placeholder="Buscar en todo el repositorio…" autocomplete="off" data-buscador readonly>
   <button id="soloperlas" type="button" aria-pressed="false">Solo perlas</button>
+  <button id="navtoggle" type="button" aria-expanded="false" aria-controls="navlinks"><span>Índice de bloques</span><span aria-hidden="true">▾</span></button>
   <div id="navlinks">
   <a href="#inicio">Cómo usar esta guía</a>
 {chr(10).join(nav)}
@@ -145,6 +148,7 @@ doc = f"""<!DOCTYPE html>
       <div class="r-g">Residente de Gastroenterología, Universidad de los Andes · Clínica Dávila / Clínica Universidad de los Andes — autoría y edición</div>
     </div>
   </div>
+  <p class="credito-lucho">Versión de estudio de Lucho, basada en el repositorio original de Moisés: correcciones académicas, recuadros «Para empezar» con fisiopatología, guía de lectura de tablas y glosario.</p>
 </div></header>
 
 <div class="inner">
@@ -152,6 +156,7 @@ doc = f"""<!DOCTYPE html>
 <h2 id="inicio">Cómo usar esta guía</h2>
 <p class="lead">Cada bloque es autosuficiente y sigue la misma estructura, para que se pueda estudiar por separado o repasar en orden.</p>
 <div class="cards">
+  <div class="card"><h5>Para empezar</h5><p>Recuadro azul al inicio de cada bloque y de cada patología grande: la idea central, la <b>fisiopatología en breve</b> y las claves para la práctica. Antes de las tablas difíciles, una línea «Cómo leer esta tabla». Las siglas con subrayado punteado muestran su definición al tocarlas (lista completa en el <a href="#glosario">glosario</a>).</p></div>
   <div class="card"><h5>Contenido</h5><p>Definiciones y clasificaciones vigentes, umbrales numéricos y algoritmos con fármaco, dosis y criterio de falla.</p></div>
   <div class="card"><h5>Qué cambió</h5><p>Tabla al inicio de cada bloque con lo nuevo frente a la guía previa (Baveno VIII frente a Baveno VII, EASL 2026 frente a 2016, etc.).</p></div>
   <div class="card"><h5>Perlas</h5><p>Caja ámbar en cada patología: definición, examen físico, anatomía patológica, laboratorio y lo que se pregunta en la visita. El botón <b>Solo perlas</b> del índice deja visibles únicamente estas cajas para un repaso rápido.</p></div>
@@ -163,6 +168,11 @@ doc = f"""<!DOCTYPE html>
 oficial y de las charlas del curso que ya los incorporaron; donde la redacción exacta del consenso importa para la conducta, el texto lo indica.
 La canasta de fármacos del GES 88 está verificada contra los lineamientos técnicos del MINSAL (Res. Exenta N° 1452, 2025) en el bloque 7. La Ley Ricarte Soto no cubre fármacos de hepatología (su única condición hepática es la tirosinemia tipo 1, con nitisinona).</p></div>
 {"".join(cuerpo)}
+
+<!-- ================= GLOSARIO ================= -->
+<h2 id="glosario">Glosario</h2>
+<p class="lead">Siglas y términos técnicos de la guía. En el texto, las palabras con <span class="gl">subrayado punteado</span> muestran su definición al tocarlas.</p>
+<dl id="glos-lista"></dl>
 
 <!-- ================= FUENTES ================= -->
 <h2 id="fuentes">Fuentes del curso</h2>

@@ -1,4 +1,14 @@
-# Repositorio Hepatología 2026
+# Repositorio de Moisés · Hepatología
+
+> **Versión de estudio de Lucho** sobre el [Repositorio Hepatología 2026](https://github.com/moropezah/repositorio-hepato-2026) del **Dr. Moisés Oropeza**, que es el autor de todo el contenido. Publicada en https://saluvel.github.io/repositorio-hepatologia/
+>
+> Qué cambia frente al original:
+> - Correcciones académicas (detalle en [REVISION.md](REVISION.md)).
+> - Recuadros «Para empezar» en cada bloque y patología (idea central, fisiopatología en breve, claves), líneas «Cómo leer esta tabla» y glosario de siglas con definición al tocar (`fuentes/guia/lucho.css`, `lucho.js`, `glosario.json`).
+> - Fila de fisiopatología en las perlas, en la consulta rápida y campo `m` (mecanismo) en cada pregunta del quiz.
+> - Sin sincronización con el Google Sheets del autor (el progreso del quiz queda en el navegador).
+> - Copia offline en un solo archivo: `python3 herramientas/generar_offline.py` → `repositorio-de-moises-hepatologia-offline.html`.
+
 
 Material de estudio de hepatología para postgrado de gastroenterología, con el marco chileno (GES 88, Ley Ricarte Soto) declarado donde cambia la conducta.
 

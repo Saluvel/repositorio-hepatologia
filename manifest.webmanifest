@@ -1,8 +1,8 @@
 {
- "id": "./?app=hepato-2026",
- "name": "Repositorio Hepatología 2026",
- "short_name": "Hepato 2026",
- "description": "Guía de estudio, consulta rápida, vademécum, calculadoras y quiz de hepatología. Dr. Moisés Oropeza Hernández.",
+ "id": "./?app=hepato-lucho",
+ "name": "Repositorio de Moisés · Hepatología",
+ "short_name": "Moisés Hepato",
+ "description": "Guía de estudio, consulta rápida, vademécum, calculadoras y quiz de hepatología del Dr. Moisés Oropeza, con correcciones y fisiopatología (versión de estudio de Lucho).",
  "lang": "es",
  "start_url": "./",
  "scope": "./",

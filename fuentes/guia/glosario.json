@@ -1,0 +1,642 @@
+[
+[
+"EP",
+"Espacio porta (estroma con la tríada vena porta, arteria hepática y conducto biliar) y vena central (vena hepática terminal, sin estroma)."
+],
+[
+"VC",
+"Espacio porta (estroma con la tríada vena porta, arteria hepática y conducto biliar) y vena central (vena hepática terminal, sin estroma)."
+],
+[
+"Acino de Rappaport",
+"Unidad funcional centrada en el eje portal, con zonas 1 (periportal), 2 y 3 (centrolobulillar) según la distancia al aporte de sangre."
+],
+[
+"placa limitante",
+"Primera hilera de hepatocitos en contacto con el estroma portal; cuando el infiltrado la cruza hay hepatitis de interfase."
+],
+[
+"emperipolesis",
+"Presencia de un linfocito intacto dentro del citoplasma de un hepatocito; frecuente en la HAI pero no específica (IAIHPG 2022)."
+],
+[
+"mHAI",
+"Índice de actividad histológica modificado: interfase, necrosis confluente, necrosis focal e inflamación portal, de 0 a 18."
+],
+[
+"Laennec 4A–4C",
+"Subclasificación de la cirrosis por el grosor de los septos, que se correlaciona con el GPVH."
+],
+[
+"PAS-D",
+"PAS tras digestión con diastasa; revela los glóbulos de alfa-1 antitripsina mal plegada en hepatocitos periportales."
+],
+[
+"factor R",
+"(ALT/LSN) ÷ (FA/LSN): ≥ 5 hepatocelular, 2–5 mixto, ≤ 2 colestásico."
+],
+[
+"Koller",
+"Corrección del INR con vitamina K parenteral, que indica malabsorción por colestasis y no falla de síntesis."
+],
+[
+"BSEP",
+"Transportadores canaliculares (ABCB11, ABCB4, ATP8B1) de ácidos biliares, fosfatidilcolina y aminofosfolípidos; sus defectos causan PFIC y BRIC."
+],
+[
+"MDR3",
+"Transportadores canaliculares (ABCB11, ABCB4, ATP8B1) de ácidos biliares, fosfatidilcolina y aminofosfolípidos; sus defectos causan PFIC y BRIC."
+],
+[
+"FIC1",
+"Transportadores canaliculares (ABCB11, ABCB4, ATP8B1) de ácidos biliares, fosfatidilcolina y aminofosfolípidos; sus defectos causan PFIC y BRIC."
+],
+[
+"BRIC",
+"Colestasis intrahepática recurrente benigna y colestasis intrahepática familiar progresiva, por defectos genéticos de transportadores canaliculares."
+],
+[
+"PFIC",
+"Colestasis intrahepática recurrente benigna y colestasis intrahepática familiar progresiva, por defectos genéticos de transportadores canaliculares."
+],
+[
+"FHA",
+"Falla hepática aguda: INR ≥ 1,5 con encefalopatía, sin hepatopatía previa, con < 26 semanas de evolución."
+],
+[
+"O'Grady",
+"Clasificación de la FHA por el intervalo ictericia–encefalopatía: hiperaguda, aguda y subaguda."
+],
+[
+"King's College",
+"Criterios pronósticos de 1989 para indicar trasplante en la FHA, por separado para paracetamol y otras causas."
+],
+[
+"Índice de Wilson revisado",
+"Puntaje de bilirrubina, INR, AST, leucocitos y albúmina; ≥ 11 predice muerte sin trasplante en el Wilson agudo."
+],
+[
+"DAMPs",
+"Patrones moleculares asociados a daño (HMGB1, ADN mitocondrial) que liberan las células necróticas y activan la inmunidad innata."
+],
+[
+"TRRC",
+"Terapia de reemplazo renal continua; en la FHA se usa para bajar el amonio aunque no haya lesión renal."
+],
+[
+"NAPQI",
+"N-acetil-p-benzoquinonaimina, el metabolito reactivo del paracetamol que se forma por CYP2E1 y se neutraliza con glutatión."
+],
+[
+"FIB-4",
+"(edad × AST) ÷ (plaquetas [10⁹/L] × √ALT); índice indirecto de fibrosis con alto valor predictivo negativo."
+],
+[
+"VCTE",
+"Elastografía de transición controlada por vibración (FibroScan); mide la rigidez hepática en kPa a partir de la velocidad de la onda de corte."
+],
+[
+"ELF",
+"Enhanced Liver Fibrosis: combina ácido hialurónico, PIIINP y TIMP-1; ≥ 9,8 sugiere fibrosis avanzada (BSG)."
+],
+[
+"cACLD",
+"Enfermedad hepática crónica avanzada compensada: rigidez ≥ 10 kPa en el paciente asintomático (Baveno)."
+],
+[
+"MetALD",
+"Esteatosis con factores cardiometabólicos y consumo de alcohol de 140–350 g/semana en mujeres o 210–420 g/semana en hombres."
+],
+[
+"AUDIT-C",
+"Versión abreviada (3 preguntas) del cuestionario AUDIT de consumo de alcohol; tamiza, pero no reemplaza cuantificar los gramos."
+],
+[
+"GPVH",
+"Gradiente de presión venosa hepática: presión suprahepática enclavada menos libre. Estima la presión portal sinusoidal; lo normal es 1–5 mmHg."
+],
+[
+"HPCS",
+"Hipertensión portal clínicamente significativa: GPVH ≥ 10 mmHg, umbral desde el cual aparecen várices y descompensación."
+],
+[
+"rigidez esplénica",
+"Elastografía del bazo con módulo de 100 Hz. Refleja el componente hemodinámico esplácnico de la hipertensión portal."
+],
+[
+"ANTICIPATE",
+"Modelos que estiman la probabilidad de HPCS a partir de la rigidez hepática y las plaquetas (más el IMC en la versión NASH)."
+],
+[
+"ANTICIPATE-NASH",
+"Modelos que estiman la probabilidad de HPCS a partir de la rigidez hepática y las plaquetas (más el IMC en la versión NASH)."
+],
+[
+"BBNS",
+"Betabloqueante no selectivo (propranolol, nadolol, carvedilol). Baja el gasto y el flujo esplácnico."
+],
+[
+"recompensación",
+"Regreso de un descompensado a un estado compensado tras controlar la causa: sin eventos ni fármacos específicos más de 6 meses y Child-Pugh A (Baveno VIII)."
+],
+[
+"descompensación adicional",
+"Segundo evento de hipertensión portal o recurrencia (resangrado, ascitis recurrente, encefalopatía recurrente, PBE, HRS-AKI, ictericia)."
+],
+[
+"TIPS preventivo",
+"TIPS en menos de 72 h tras una hemorragia variceal en pacientes de alto riesgo (Child C 10–13, o B 8–9 con sangrado activo)."
+],
+[
+"FIPS",
+"Índice de Freiburg: estima la mortalidad tras un TIPS electivo (≥ 0,92 es alto riesgo)."
+],
+[
+"GOV",
+"Clasificación de Sarin de las várices gástricas: gastroesofágicas (GOV1, GOV2) o gástricas aisladas (IGV1 fúndicas, IGV2 en otras zonas del estómago)."
+],
+[
+"IGV",
+"Clasificación de Sarin de las várices gástricas: gastroesofágicas (GOV1, GOV2) o gástricas aisladas (IGV1 fúndicas, IGV2 en otras zonas del estómago)."
+],
+[
+"BRTO",
+"Obliteración retrógrada transvenosa con balón de várices gástricas a través del shunt gastrorrenal."
+],
+[
+"SEMS",
+"Prótesis esofágica metálica autoexpandible, que sirve de puente en la hemorragia variceal refractaria."
+],
+[
+"GAVE",
+"Ectasia vascular antral gástrica: capilares antrales dilatados con trombos de fibrina, que no dependen de la presión portal."
+],
+[
+"VALDIG",
+"Grupo internacional de enfermedades vasculares hepáticas que define los criterios de trombosis portal, Budd-Chiari y PSVD."
+],
+[
+"PSVD",
+"Trastorno vascular porto-sinusoidal o fibrosis portal no cirrótica: hipertensión portal presinusoidal sin cirrosis, con venopatía portal obliterativa."
+],
+[
+"NCPF",
+"Trastorno vascular porto-sinusoidal o fibrosis portal no cirrótica: hipertensión portal presinusoidal sin cirrosis, con venopatía portal obliterativa."
+],
+[
+"HNR",
+"Hiperplasia nodular regenerativa: nódulos hepatocitarios sin fibrosis por perfusión portal heterogénea. Se ve con tinción de reticulina."
+],
+[
+"cavernoma portal",
+"Red de colaterales hepatópetas que reemplaza a una porta con trombosis crónica."
+],
+[
+"colangiopatía portal",
+"Alteración biliar por compresión de las colaterales del cavernoma; puede dar ictericia o colangitis."
+],
+[
+"Yerdel",
+"Clasificación de la trombosis portal para el trasplante (grados 1–4, según la oclusión de la porta y la mesentérica superior)."
+],
+[
+"SOS",
+"Síndrome de obstrucción sinusoidal (enfermedad venooclusiva): daño del endotelio sinusoidal de la zona 3 por tóxicos."
+],
+[
+"NMP",
+"Neoplasia mieloproliferativa, la causa más frecuente de Budd-Chiari y de trombosis portal no cirrótica. Puede tener un hemograma normal."
+],
+[
+"ACOD",
+"Anticoagulante oral directo. En trombosis portal con cirrosis se usa en Child A, con cautela en B y no en C."
+],
+[
+"HBPM",
+"Heparina de bajo peso molecular; se inicia con ella en la enfermedad vascular hepática y se mantiene durante la ligadura."
+],
+[
+"GASA",
+"Gradiente de albúmina sérica-ascítica; ≥ 1,1 g/dL indica ascitis por hipertensión portal."
+],
+[
+"PBE",
+"Peritonitis bacteriana espontánea: PMN ≥ 250/mm³ en ascitis sin foco quirúrgico intraabdominal."
+],
+[
+"bacterascitis",
+"Cultivo positivo de ascitis con PMN < 250/mm³."
+],
+[
+"Runyon",
+"≥ 2 de: proteínas > 1 g/dL, glucosa < 50 mg/dL, LDH > LSN sérico en ascitis; sugieren peritonitis secundaria."
+],
+[
+"ascitis refractaria",
+"Ascitis resistente o intratable por diuréticos, o con recurrencia precoz (< 4 semanas), según el ICA."
+],
+[
+"DCPP",
+"Disfunción circulatoria post-paracentesis: activación vasoconstrictora tras grandes volúmenes sin albúmina."
+],
+[
+"HRS-AKI",
+"Lesión renal aguda funcional de la cirrosis con ascitis, sin respuesta a la expansión y sin daño estructural."
+],
+[
+"ICA-ADQI 2024",
+"Consenso del International Club of Ascites y la Acute Disease Quality Initiative que redefine la LRA en cirrosis (agrega la diuresis)."
+],
+[
+"terlipresina",
+"Análogo de la vasopresina, agonista V1, vasoconstrictor esplácnico usado en HRS-AKI y hemorragia variceal."
+],
+[
+"West Haven",
+"Escala clínica de la encefalopatía hepática, de mínima a grado IV (coma)."
+],
+[
+"ISHEN",
+"Clasificación que agrupa la encefalopatía en encubierta (mínima + I) y manifiesta (II–IV)."
+],
+[
+"PHES",
+"Psychometric Hepatic Encephalopathy Score: batería psicométrica para la encefalopatía mínima."
+],
+[
+"ACLF",
+"Insuficiencia hepática aguda sobre crónica: descompensación con fallas orgánicas y alta mortalidad a corto plazo."
+],
+[
+"CLIF-C OF",
+"Puntaje de falla orgánica EASL-CLIF (6 sistemas, 1–3 puntos cada uno) que define y gradúa el ACLF."
+],
+[
+"CLIF-C ACLF",
+"Puntaje pronóstico: 10 × (0,33 × CLIF-C OF + 0,04 × edad + 0,63 × ln leucocitos − 2)."
+],
+[
+"NACSELD",
+"Consorcio norteamericano; define ACLF por ≥ 2 fallas extrahepáticas."
+],
+[
+"AARC",
+"Puntaje del APASL ACLF Research Consortium (bilirrubina, encefalopatía, INR, lactato, creatinina)."
+],
+[
+"TAM",
+"Puntaje de futilidad del trasplante en ACLF (edad ≥ 53, lactato ≥ 4, VM con PaO₂/FiO₂ ≤ 200, leucocitos ≤ 10)."
+],
+[
+"PAMP",
+"Patrones moleculares asociados a patógenos o a daño celular que activan la inmunidad innata."
+],
+[
+"DAMP",
+"Patrones moleculares asociados a patógenos o a daño celular que activan la inmunidad innata."
+],
+[
+"CAID",
+"Disfunción inmune asociada a cirrosis: inflamación sistémica con inmunoparesia simultánea."
+],
+[
+"hemostasia rebalanceada",
+"Equilibrio nuevo y frágil por caída paralela de factores pro y anticoagulantes en la cirrosis."
+],
+[
+"ROTEM/TEG",
+"Pruebas viscoelásticas de sangre total que evalúan la formación y la lisis del coágulo."
+],
+[
+"LFI",
+"Liver Frailty Index: prensión, levantadas de silla y equilibrio; frágil ≥ 4,5."
+],
+[
+"SMI L3",
+"Índice muscular esquelético en L3 por TC; sarcopenia < 50 (hombres) y < 39 cm²/m² (mujeres)."
+],
+[
+"VOCAL-Penn",
+"Modelo de mortalidad postoperatoria en cirrosis, superior a MELD y Child-Pugh."
+],
+[
+"SHP",
+"Síndrome hepatopulmonar (hipoxemia por dilataciones vasculares pulmonares) / hipertensión portopulmonar (HAP precapilar con hipertensión portal)."
+],
+[
+"HPoP",
+"Síndrome hepatopulmonar (hipoxemia por dilataciones vasculares pulmonares) / hipertensión portopulmonar (HAP precapilar con hipertensión portal)."
+],
+[
+"MASLD",
+"Enfermedad hepática esteatósica asociada a disfunción metabólica: esteatosis más al menos un criterio cardiometabólico y consumo de alcohol bajo el umbral."
+],
+[
+"MASH",
+"Esteatohepatitis asociada a disfunción metabólica: esteatosis con inflamación lobulillar y balonamiento hepatocitario."
+],
+[
+"PNPLA3 I148M",
+"Variante del gen de la adiponutrina que retiene triglicéridos en la gota lipídica y aumenta el riesgo de MASH, fibrosis y HCC."
+],
+[
+"THR-β",
+"Receptor β de hormona tiroidea, predominante en el hepatocito; blanco del resmetirom."
+],
+[
+"PEth",
+"Fosfatidiletanol: fosfolípido del eritrocito que solo se forma en presencia de etanol y refleja el consumo de las últimas 2–4 semanas."
+],
+[
+"TUA",
+"Trastorno por uso de alcohol (DSM-5)."
+],
+[
+"Lille",
+"Puntaje dinámico que, con la variación de la bilirrubina al día 4–7 de corticoides, identifica a los no respondedores en la HAA (> 0,45)."
+],
+[
+"cccDNA",
+"DNA circular covalentemente cerrado del VHB: minicromosoma nuclear que sirve de molde para todos los transcritos virales y no eliminan los análogos."
+],
+[
+"NTCP",
+"Polipéptido cotransportador de taurocolato y sodio: transportador basolateral de ácidos biliares que el VHB y el VHD usan como receptor de entrada."
+],
+[
+"qHBsAg",
+"Cuantificación del HBsAg en suero, útil para definir infección inactiva y decidir la suspensión de análogos."
+],
+[
+"cura funcional",
+"Pérdida sostenida de HBsAg con DNA indetectable fuera de tratamiento."
+],
+[
+"RVS12",
+"Respuesta virológica sostenida: RNA-VHC indetectable 12 semanas después de terminar el tratamiento; equivale a curación."
+],
+[
+"NS5A",
+"Proteínas del VHC: organizadora del complejo de replicación, polimerasa de RNA y proteasa, blancos de los AAD."
+],
+[
+"NS5B",
+"Proteínas del VHC: organizadora del complejo de replicación, polimerasa de RNA y proteasa, blancos de los AAD."
+],
+[
+"NS3-4A",
+"Proteínas del VHC: organizadora del complejo de replicación, polimerasa de RNA y proteasa, blancos de los AAD."
+],
+[
+"seroconversión reversa",
+"Reaparición del HBsAg en una persona con infección resuelta (HBsAg−/anti-HBc+) por inmunosupresión."
+],
+[
+"PDC-E2",
+"Componente E2 del complejo piruvato deshidrogenasa mitocondrial, autoantígeno reconocido por los AMA en la CBP."
+],
+[
+"paraguas de bicarbonato",
+"Capa de HCO3− que el colangiocito secreta (vía AE2) para mantener desprotonados los ácidos biliares y protegerse de ellos."
+],
+[
+"IAIHG",
+"International Autoimmune Hepatitis Group: define criterios diagnósticos y de respuesta en HAI."
+],
+[
+"6-TGN",
+"Metabolitos de la azatioprina: el activo inmunosupresor (6-tioguanina nucleótidos) y el hepatotóxico (6-metilmercaptopurina)."
+],
+[
+"6-MMP",
+"Metabolitos de la azatioprina: el activo inmunosupresor (6-tioguanina nucleótidos) y el hepatotóxico (6-metilmercaptopurina)."
+],
+[
+"PPAR",
+"Receptores activados por proliferadores de peroxisomas (α, δ, γ): factores de transcripción blanco de fibratos, elafibranor y seladelpar."
+],
+[
+"IBAT",
+"Transportador ileal de ácidos biliares; su inhibición (linerixibat, maralixibat) reduce el pool de ácidos biliares y el prurito."
+],
+[
+"HISORt",
+"Criterios diagnósticos de la colangitis por IgG4: histología, imagen, serología, otros órganos y respuesta al tratamiento."
+],
+[
+"MAdCAM-1",
+"Molécula de adhesión de la mucosa intestinal expresada de forma aberrante en el hígado en la CEP, que atrae linfocitos intestinales."
+],
+[
+"hepcidina",
+"Hormona hepática que degrada la ferroportina y así frena la absorción intestinal y la liberación macrofágica de hierro."
+],
+[
+"ferroportina",
+"Único exportador celular de hierro (enterocito, macrófago, hepatocito); su resistencia a la hepcidina causa la enfermedad de la ferroportina."
+],
+[
+"NTBI",
+"Hierro no unido a transferrina que aparece con saturación alta y entra a los tejidos parenquimatosos generando radicales libres."
+],
+[
+"hierro lábil plasmático",
+"Hierro no unido a transferrina que aparece con saturación alta y entra a los tejidos parenquimatosos generando radicales libres."
+],
+[
+"ATP7B",
+"ATPasa transportadora de cobre del hepatocito que incorpora cobre a la ceruloplasmina y lo excreta a la bilis; mutada en Wilson."
+],
+[
+"REC",
+"Proporción del cobre sérico intercambiable sobre el total; > 18,5 % discrimina Wilson con alta exactitud."
+],
+[
+"ALAS1",
+"Sintasa del ácido aminolevulínico hepática, paso limitante del hemo y blanco de la hemina y del givosirán."
+],
+[
+"Ley de Hy",
+"ALT > 3 × LSN con bilirrubina > 2 × LSN sin obstrucción en DILI hepatocelular; ~10 % de muerte o trasplante."
+],
+[
+"RUCAM",
+"Escalas de causalidad de DILI; RECAM (2022) es la versión revisada y electrónica."
+],
+[
+"RECAM",
+"Escalas de causalidad de DILI; RECAM (2022) es la versión revisada y electrónica."
+],
+[
+"DRESS",
+"Reacción a fármacos con eosinofilia y síntomas sistémicos (fiebre, exantema, compromiso de órganos) con latencia de 2–8 semanas."
+],
+[
+"CTCAE",
+"Criterios terminológicos de eventos adversos del NCI; gradúan la hepatitis por inmunoterapia según el múltiplo del LSN."
+],
+[
+"sFlt-1",
+"Receptor soluble de VEGF liberado por la placenta isquémica; mediador central de la preeclampsia y del HELLP."
+],
+[
+"LCHAD",
+"3-hidroxiacil-CoA deshidrogenasa de cadena larga (proteína trifuncional mitocondrial); su déficit fetal se asocia a HGAE."
+],
+[
+"Swansea",
+"14 criterios clínicos y de laboratorio; ≥ 6 sin otra causa diagnostican hígado graso agudo del embarazo."
+],
+[
+"Tennessee",
+"Definición de HELLP: LDH ≥ 600 U/L, AST ≥ 70 U/L y plaquetas ≤ 100.000/µL."
+],
+[
+"LI-RADS",
+"Sistema del ACR para categorizar observaciones hepáticas en riesgo de HCC (LR-1 a LR-5, LR-M, LR-TIV)."
+],
+[
+"ALBI",
+"Score de albúmina-bilirrubina que gradúa la función hepática en HCC con más objetividad que el Child-Pugh."
+],
+[
+"PAGE-B",
+"Score (edad, sexo, plaquetas) que estima el riesgo de HCC en VHB tratado; ≥ 10 indica vigilancia."
+],
+[
+"DCP",
+"Protrombina descarboxilada producida por el HCC; biomarcador complementario de la AFP (componente del GALAD)."
+],
+[
+"PIVKA-II",
+"Protrombina descarboxilada producida por el HCC; biomarcador complementario de la AFP (componente del GALAD)."
+],
+[
+"TACE",
+"Quimioembolización transarterial y radioembolización con itrio-90; aprovechan la irrigación arterial del HCC."
+],
+[
+"TARE",
+"Quimioembolización transarterial y radioembolización con itrio-90; aprovechan la irrigación arterial del HCC."
+],
+[
+"Protocolo Mayo",
+"Quimiorradioterapia neoadyuvante seguida de trasplante en colangiocarcinoma perihiliar irresecable < 3 cm sin metástasis."
+],
+[
+"OATP1B1/1B3",
+"Transportadores sinusoidales del hepatocito que captan el gadoxetato; explican la fase hepatobiliar de la RM."
+],
+[
+"fase hepatobiliar",
+"Adquisición de RM ~20 min después del gadoxetato, cuando los hepatocitos funcionantes ya lo captaron."
+],
+[
+"PEComa",
+"Familia de tumores de células epitelioides perivasculares (angiomiolipoma), positivos para HMB-45 y Melan-A."
+],
+[
+"PAIR",
+"Punción, aspiración, inyección de escolicida y reaspiración del quiste hidatídico, bajo albendazol."
+],
+[
+"CE1–CE5",
+"Clasificación ecográfica del quiste hidatídico, desde activo (CE1–2) y en transición (CE3) hasta inactivo (CE4–5)."
+],
+[
+"malformación de la placa ductal",
+"Falla del remodelado embrionario de los conductos biliares; base de hamartomas, fibrosis hepática congénita y Caroli."
+],
+[
+"MELD 3.0",
+"MELD que agrega sexo femenino y albúmina y ajusta los coeficientes para corregir la desventaja de las mujeres."
+],
+[
+"Metroticket 2.0",
+"Modelo de riesgos competitivos que combina tamaño, número de nódulos y AFP para estimar la sobrevida específica por HCC tras el trasplante."
+],
+[
+"downstaging",
+"Reducir con terapia locorregional un HCC fuera de Milán hasta entrar en criterios, con AFP < 500 y ≥ 3 meses de observación."
+],
+[
+"Banff RAI",
+"Índice de actividad del rechazo agudo: infiltrado portal, daño ductal y endotelitis, cada uno de 0 a 3."
+],
+[
+"ICN",
+"Inhibidor de calcineurina (tacrolimus, ciclosporina): bloquea NFAT y la transcripción de IL-2."
+],
+[
+"D+/R−",
+"Donante seropositivo y receptor seronegativo para CMV: el mayor riesgo, con indicación de profilaxis con valganciclovir."
+],
+[
+"NRP",
+"Perfusión regional normotérmica en el donante en asistolia, perfusión hipotérmica oxigenada y perfusión normotérmica ex situ del injerto."
+],
+[
+"HOPE",
+"Perfusión regional normotérmica en el donante en asistolia, perfusión hipotérmica oxigenada y perfusión normotérmica ex situ del injerto."
+],
+[
+"LSM",
+"Rigidez hepática (50 Hz) y esplénica (100 Hz) medidas por elastografía de transición, en kPa."
+],
+[
+"SSM",
+"Rigidez hepática (50 Hz) y esplénica (100 Hz) medidas por elastografía de transición, en kPa."
+],
+[
+"CAP",
+"Parámetro de atenuación controlada del Fibroscan (dB/m) que estima la esteatosis."
+],
+[
+"EUS-PPG",
+"Gradiente de presión portal y biopsia hepática guiados por endosonografía."
+],
+[
+"EUS-LB",
+"Gradiente de presión portal y biopsia hepática guiados por endosonografía."
+],
+[
+"LR-M",
+"Categoría LI-RADS de malignidad probable no específica de HCC (realce en anillo, lavado precoz); requiere biopsia."
+],
+[
+"Tokio 2018",
+"Criterios diagnósticos y de gravedad (grados I–III) de la colecistitis y la colangitis agudas."
+],
+[
+"LPAC",
+"Colelitiasis asociada a fosfolípidos bajos por mutación de ABCB4: cálculos antes de los 40 años que recurren tras la colecistectomía."
+],
+[
+"Mirizzi",
+"Obstrucción o fístula del hepático común por un cálculo del bacinete o del cístico, graduada según cuánta circunferencia de la vía biliar destruye."
+],
+[
+"visión crítica de seguridad",
+"Identificar solo dos estructuras (cístico y arteria cística) entrando en la vesícula antes de clipar; previene la lesión de la vía biliar."
+],
+[
+"CLIF-OF",
+"Escala de seis órganos del consorcio EASL-CLIF y puntaje pronóstico derivado de ella (más edad y leucocitos)."
+],
+[
+"GAHS",
+"Puntajes pronósticos de la hepatitis alcohólica (Glasgow y español: edad, bilirrubina, INR, creatinina)."
+],
+[
+"ABIC",
+"Puntajes pronósticos de la hepatitis alcohólica (Glasgow y español: edad, bilirrubina, INR, creatinina)."
+],
+[
+"Leipzig",
+"Puntaje diagnóstico de Wilson: ≥ 4 establece el diagnóstico, 3 es posible, ≤ 2 muy improbable."
+],
+[
+"PMN",
+"Polimorfonucleares en el líquido ascítico; ≥ 250/mm³ diagnostica PBE."
+]
+]
