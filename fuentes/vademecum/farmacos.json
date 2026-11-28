@@ -135,14 +135,14 @@
    "cl": "Betabloqueador no selectivo (β1: ↓ gasto; β2: vasoconstricción esplácnica).",
    "ind": "Profilaxis primaria y secundaria de hemorragia variceal; alternativa a carvedilol.",
    "dos": "20–40 mg cada 12 h; titular cada 2–3 días a FC 55–60 lpm.",
-   "aj": "Máximo <b>160 mg/día sin ascitis y 80 mg/día con ascitis</b> (Baveno VII, no modificado por Baveno VIII).",
+   "aj": "Máximo <b>320 mg/día sin ascitis y 160 mg/día con ascitis</b> (AASLD 2017, cifras repetidas por las guías de 2024). Baveno VIII no fija otro techo: prefiere carvedilol y pide reducir o suspender si PAM &lt; 65, PAS &lt; 90 mmHg o HRS-AKI.",
    "mon": "",
    "ea": "Fatiga, broncoespasmo, enmascara hipoglicemia.",
    "cob": [
     "g88"
    ],
-   "ch": "En la canasta GES 88. Lineamiento GES 88 (Res. Exenta N° 1452): techo de 320 mg/día (160 con ascitis), el doble del de Baveno: usar el techo de Baveno.",
-   "ev": "Baveno VII",
+   "ch": "En la canasta GES 88. Lineamiento GES 88 (Res. Exenta N° 1452): techo de 320 mg/día (160 con ascitis), que coincide con AASLD.",
+   "ev": "AASLD 2017 · Baveno VIII",
    "lin": "Alternativa a carvedilol si no lo tolera o en profilaxis secundaria con ligadura.",
    "resp": "Meta: FC 55–60 lpm; respuesta hemodinámica (GPVH) solo si se mide.",
    "plan": [

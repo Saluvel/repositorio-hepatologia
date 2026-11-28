@@ -117,6 +117,8 @@ Revisión completa de la guía (20 bloques), la consulta rápida, el vademécum,
 
 ### Ajustes de coherencia entre módulos
 
+- [b02, b03, b07 y vademécum] **Techo de propranolol**: decía que Baveno fija 160 mg/día sin ascitis y 80 mg/día con ascitis, y que el GES 88 «duplica» ese techo. Ahora: **320 mg/día sin ascitis y 160 mg/día con ascitis** (AASLD 2017, cifras repetidas por las guías croatas de portal 2024), que coinciden con el GES 88; nadolol 160/80. Baveno VIII (J Hepatol 2026;85:993) no fija otro techo: prefiere carvedilol y pide reducir o suspender el BBNS si PAM < 65, PAS < 90 mmHg o HRS-AKI. El 160/80 del texto original correspondía al nadolol.
+
 - [b06 y quiz] Futilidad del trasplante en ACLF: «TAM > 2» pasa a «TAM ≥ 2» (Artru, J Hepatol 2017), igual que la consulta rápida.
 - [b16] Cortes de sarcopenia en L3: de 38,5/52,4 cm²/m² (oncología) a 39/50 cm²/m² (AASLD 2021, cirrosis), igual que b07, perlas y quiz.
 
